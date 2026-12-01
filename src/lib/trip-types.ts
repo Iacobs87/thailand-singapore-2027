@@ -87,29 +87,22 @@ export interface Transfer {
   statusRo: StatusRo;
 }
 
-export interface Bag {
-  id: string;
-  model: string;
-  volumeLiters: number;
-  count: number;
-  dimensionsCm: string;
+export interface BaggagePerson {
+  /** Neutral label; never a real name (the repo is public). */
+  who: string;
+  cabin: string;
+  checked: string;
+  checkedStatus?: StatusRo;
 }
 
-export interface AirlineLimit {
-  id: string;
+export interface BaggageAllowance {
+  flightIds: string[];
   airline: string;
-  flightId: string;
-  combinedCarryOnKgPerPerson: number;
-  mainBagMaxCm: [number, number, number];
-  personalItemMaxCm: [number, number, number];
-}
-
-export interface Luggage {
-  travelers: number;
-  planned: Bag[];
-  optional: Bag[];
-  airlineLimits: AirlineLimit[];
-  rulesToVerify: string[];
+  fare: string;
+  persons: BaggagePerson[];
+  sizes: string[];
+  source: string;
+  url: string;
 }
 
 export interface ChecklistItem {
@@ -151,7 +144,7 @@ export interface TripData {
   flights: Flight[];
   days: Day[];
   transfers: Transfer[];
-  luggage: Luggage;
+  baggage: BaggageAllowance[];
   checklist: ChecklistItem[];
   entryForms: EntryForm[];
   assumptions: string[];

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FlightBaggage } from "@/components/BaggageInfo";
 import { StatusLinks } from "@/components/StatusLinks";
 import { Card, ExtLink, Note, PageTitle, SectionTitle, StatusBadge } from "@/components/ui";
 import { flightDuration, formatDate, timeOf, trip, TZ_LABEL } from "@/lib/trip";
@@ -52,6 +53,7 @@ export default function Transport() {
                 </div>
               </dl>
               <StatusLinks flight={f} />
+              <FlightBaggage flightId={f.id} />
               {f.notes && f.notes.length > 0 && (
                 <ul className="mt-2 space-y-0.5 text-sm text-stone-600">
                   {f.notes.map((n) => (

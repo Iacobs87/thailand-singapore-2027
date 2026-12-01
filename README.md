@@ -1,6 +1,6 @@
 # Thailanda & Singapore — ianuarie 2027
 
-Personal travel companion for two: itinerary, transport, destinations, luggage checks, checklist, map.
+Personal travel companion for two: itinerary, transport, destinations, baggage allowance, checklist, map.
 Romanian UI, static site (no backend), works on a phone and keeps visited pages available offline.
 
 ## Edit the trip
@@ -14,7 +14,7 @@ Everything comes from **`src/data/trip-data.json`**. Types are in `src/lib/trip-
 - Times are destination-local strings (`"2027-01-05T07:00"`) plus a timezone; flight durations are computed with the timezone offset.
 - Push to `main` and the site redeploys in ~1 minute.
 
-Checklist ticks, notes and bag measurements are stored in each phone's browser (`localStorage`).
+Checklist ticks and notes are stored in each phone's browser (`localStorage`).
 They don't sync automatically — use **Checklist → Exportă / Importă** to copy them between phones.
 
 ## Run locally

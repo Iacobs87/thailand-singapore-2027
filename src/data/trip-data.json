@@ -754,57 +754,6 @@
       "statusRo": "Planificat"
     }
   ],
-  "luggage": {
-    "travelers": 2,
-    "planned": [
-      {
-        "id": "rab",
-        "model": "Rab Expedition II Kitbag",
-        "volumeLiters": 50,
-        "count": 1,
-        "dimensionsCm": "NESIGUR: lungime observată 65 cm; o discuție anterioară indica 55 × 32 × 27 — măsoară geanta reală"
-      },
-      {
-        "id": "forclaz",
-        "model": "Forclaz Travel 500 Organizer",
-        "volumeLiters": 40,
-        "count": 1,
-        "dimensionsCm": "Citat anterior 55 × 32 × 27; verifică modelul exact"
-      }
-    ],
-    "optional": [
-      {
-        "id": "deuter",
-        "model": "Deuter Trans Alpine 22 SL",
-        "volumeLiters": 22,
-        "count": 1,
-        "dimensionsCm": "50 × 26 × 20, verifică revizia"
-      }
-    ],
-    "airlineLimits": [
-      {
-        "id": "airasia",
-        "airline": "Thai AirAsia",
-        "flightId": "fd359",
-        "combinedCarryOnKgPerPerson": 7,
-        "mainBagMaxCm": [56, 36, 23],
-        "personalItemMaxCm": [40, 30, 10]
-      },
-      {
-        "id": "scoot",
-        "airline": "Scoot (Economy)",
-        "flightId": "tr548",
-        "combinedCarryOnKgPerPerson": 10,
-        "mainBagMaxCm": [54, 38, 23],
-        "personalItemMaxCm": [40, 30, 10]
-      }
-    ],
-    "rulesToVerify": [
-      "Thai AirAsia: bază 7 kg bagaj de mână combinat per pasager, geantă principală max 56 × 36 × 23 cm, obiect personal max 40 × 30 × 10 cm. Pe bilete: 7 kg de persoană, iar unul dintre voi are în plus Xtra Carry On; verificați în aplicația AirAsia ce greutate adaugă (calculatorul de mai sus folosește 7 kg)",
-      "Scoot Economy: bază 10 kg bagaj de mână combinat per pasager, geantă principală max 54 × 38 × 23 cm, obiect personal max 40 × 30 × 10 cm. Pe bilete: 10 kg de persoană incluse",
-      "Orice depășire de dimensiune poate duce la predarea bagajului la poartă; nu presupune că micile depășiri sunt tolerate"
-    ]
-  },
   "checklist": [
     {
       "id": "check-tickets",
@@ -893,8 +842,13 @@
       "url": "https://tdac.immigration.go.th/"
     },
     {
+      "id": "check-bag-turkish",
+      "label": "Verifică în Manage booking la Turkish Airlines dacă biletele EcoFly includ bagaj de cală",
+      "done": false
+    },
+    {
       "id": "check-bag",
-      "label": "Măsoară și cântărește bagajele; verifică regulile AirAsia și Scoot",
+      "label": "Cântărește bagajele de cabină (limita cea mai mică: 7 kg, AirAsia, 5 ianuarie)",
       "done": false
     },
     {
@@ -924,8 +878,7 @@
     "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
     "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit.",
-    "Dimensiunile genților Rab și Forclaz trebuie măsurate pe modelele fizice (lungimea Rab: 55 sau 65 cm?).",
-    "Regulile de bagaje AirAsia și Scoot trebuie verificate pe site-urile oficiale înainte de zbor.",
+    "Bagajul de cală la Turkish Airlines nu apare în PDF-ul biletului. Dimensiunile bagajelor de cabină și totalul Xtra Carry On sunt reguli generale ale companiilor; reverificați înainte de zbor.",
     "Piața Lard Yai din 17 ianuarie depinde de program — verifică local.",
     "Datele de deschidere pentru TDAC și SG Arrival Card se verifică pe site-urile oficiale.",
     "Pe hartă, Ao Nang, Phuket și Cheow Lan Lake au poziții aproximative."
@@ -994,6 +947,114 @@
       "departureTimezone": "Asia/Singapore",
       "arrivalLocal": "2027-01-08T17:40",
       "arrivalTimezone": "Asia/Bangkok"
+    }
+  ],
+  "baggage": [
+    {
+      "flightIds": [
+        "tk1044",
+        "tk58"
+      ],
+      "airline": "Turkish Airlines",
+      "fare": "Economy, EcoFly",
+      "persons": [
+        {
+          "who": "Persoana 1",
+          "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
+          "checked": "Cală, tarif EcoFly:",
+          "checkedStatus": "De verificat"
+        },
+        {
+          "who": "Persoana 2",
+          "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
+          "checked": "Cală, tarif EcoFly:",
+          "checkedStatus": "De verificat"
+        }
+      ],
+      "sizes": [
+        "Bagaj de cabină: 55 × 40 × 23 cm",
+        "Obiect personal: 40 × 30 × 15 cm"
+      ],
+      "source": "Cabină: regula Turkish Airlines pentru Economy. Cala nu apare în PDF-ul biletului; se vede în Manage booking → Baggage.",
+      "url": "https://www.turkishairlines.com/en-ro/any-questions/carry-on-baggage/"
+    },
+    {
+      "flightIds": [
+        "fd359"
+      ],
+      "airline": "Thai AirAsia",
+      "fare": "Economy Promo",
+      "persons": [
+        {
+          "who": "Persoana 1",
+          "cabin": "7 kg + Xtra Carry On: 14 kg în total, max 10 kg într-un singur bagaj",
+          "checked": "Fără bagaj de cală pe bilet"
+        },
+        {
+          "who": "Persoana 2",
+          "cabin": "7 kg în total (bagaj principal + obiect personal)",
+          "checked": "Fără bagaj de cală pe bilet"
+        }
+      ],
+      "sizes": [
+        "Bagaj principal: 56 × 36 × 23 cm",
+        "Obiect personal: 40 × 30 × 10 cm"
+      ],
+      "source": "7 kg și Xtra Carry On sunt pe bilet. Totalul de 14 kg și dimensiunile sunt din regulile generale AirAsia; reverificați-le în aplicație.",
+      "url": "https://www.airasia.com/aa/inflight-comforts/en/gb/baggage.html"
+    },
+    {
+      "flightIds": [
+        "tr548"
+      ],
+      "airline": "Scoot",
+      "fare": "Economy",
+      "persons": [
+        {
+          "who": "Persoana 1",
+          "cabin": "10 kg în total (bagaj principal + obiect personal)",
+          "checked": "Fără bagaj de cală pe bilet"
+        },
+        {
+          "who": "Persoana 2",
+          "cabin": "10 kg în total (bagaj principal + obiect personal)",
+          "checked": "Fără bagaj de cală pe bilet"
+        }
+      ],
+      "sizes": [
+        "Bagaj principal: 54 × 38 × 23 cm",
+        "Obiect personal: 40 × 30 × 10 cm"
+      ],
+      "source": "10 kg de persoană sunt pe bilet. Dimensiunile sunt din regulile generale Scoot; reverificați-le pe site.",
+      "url": "https://www.flyscoot.com/"
+    },
+    {
+      "flightIds": [
+        "tk167",
+        "tk1043"
+      ],
+      "airline": "Turkish Airlines",
+      "fare": "Economy, EcoFly",
+      "persons": [
+        {
+          "who": "Persoana 1",
+          "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
+          "checked": "Cală, tarif EcoFly:",
+          "checkedStatus": "De verificat"
+        },
+        {
+          "who": "Persoana 2",
+          "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
+          "checked": "Cală, tarif EcoFly:",
+          "checkedStatus": "De verificat"
+        }
+      ],
+      "sizes": [
+        "Bagaj de cabină: 55 × 40 × 23 cm",
+        "Obiect personal: 40 × 30 × 15 cm"
+      ],
+      "source": "Cabină: regula Turkish Airlines pentru Economy. Cala nu apare în PDF-ul biletului; se vede în Manage booking → Baggage.",
+      "url": "https://www.turkishairlines.com/en-ro/any-questions/carry-on-baggage/"
     }
   ]
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baggageFor } from "@/components/BaggageInfo";
 import { PrintButton } from "./PrintButton";
 import { dayNumber, flightDuration, formatDate, timeOf, trip } from "@/lib/trip";
 
@@ -26,6 +27,11 @@ export default function Print() {
               <td className="py-1 pr-2 whitespace-nowrap">{formatDate(f.date, true)}</td>
               <td className="py-1 pr-2">
                 {f.airline} {f.flightNumber} — {f.route}
+                {baggageFor(f.id)?.persons.map((p) => (
+                  <span key={p.who} className="block text-xs text-stone-500">
+                    {p.who}: {p.cabin}; cală: {(p.checkedStatus ?? p.checked).toLowerCase()}
+                  </span>
+                ))}
               </td>
               <td className="py-1 pr-2 whitespace-nowrap tabular-nums">
                 {timeOf(f.departureLocal)} → {timeOf(f.arrivalLocal)}
