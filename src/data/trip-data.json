@@ -43,8 +43,9 @@
         "Bărci pe râul Chao Phraya pentru zona templelor"
       ],
       "notes": [
+        "Rezervarea începe pe 1 ianuarie, iar voi ajungeți pe 2 ianuarie după 04:15: anunțați hotelul din timp, ca să nu fiți considerați neprezentați",
         "Confirmă direct cu hotelul sosirea pe 2 ianuarie în jur de 06:30–07:00",
-        "Pe 5 ianuarie plecare spre DMK în jur de 03:00"
+        "Pe 5 ianuarie plecați în jur de 03:00, înainte de intervalul de check-out (06:00): stabiliți plecarea cu o zi înainte"
       ],
       "arrivalDate": "2027-01-02",
       "hotel": {
@@ -53,9 +54,12 @@
         "url": "https://www.booking.com/hotel/th/villa-mungkala.html",
         "details": [
           "Cameră dublă standard, pat queen",
+          "Etajele superioare sunt accesibile doar pe scări",
           "Noaptea de 1 ianuarie este inclusă, pentru sosirea foarte devreme pe 2 ianuarie",
           "Anulare gratuită până pe 24 decembrie 2026 (ora locală)"
-        ]
+        ],
+        "checkInTime": "13:00–23:00 (ajungeți pe 2 ianuarie dimineața; anunțați hotelul)",
+        "checkOutTime": "06:00–10:30 (plecați în jur de 03:00; stabiliți dinainte)"
       }
     },
     {
@@ -81,6 +85,7 @@
         "MRT prin Tanah Merah sau taxi de la Changi spre Bugis"
       ],
       "notes": [
+        "Hotelul cere să îi comunicați dinainte ora estimată a sosirii",
         "Ianuarie poate fi ploios; păstrează alternative indoor"
       ],
       "hotel": {
@@ -90,8 +95,9 @@
         "checkInTime": "de la 15:00",
         "checkOutTime": "până la 12:00",
         "details": [
-          "Cameră standard double/twin, fără fereastră",
+          "Cameră standard fără fereastră; ați cerut un pat dublu mare (nu e garantat)",
           "Mic dejun inclus",
+          "La check-in: act de identitate cu fotografie și card de credit fizic",
           "Nerambursabil"
         ]
       }
@@ -140,7 +146,10 @@
         "checkOutTime": "07:00–12:00",
         "details": [
           "Cottage pe uscat; toate cele trei nopți aici",
-          "Mesele nu sunt incluse (nici micul dejun)"
+          "Mesele nu sunt incluse (nici micul dejun)",
+          "Ventilator, plasă de țânțari, balcon; toată unitatea la parter",
+          "Wi-Fi doar în zonele publice",
+          "Nefumători (cerut la rezervare)"
         ]
       },
       "suggestedAreas": [],
@@ -315,8 +324,8 @@
       "departureTimezone": "Europe/Bucharest",
       "arrivalLocal": "2027-01-01T12:30",
       "arrivalTimezone": "Europe/Istanbul",
-      "status": "not_verified",
-      "statusRo": "De verificat",
+      "status": "confirmed",
+      "statusRo": "Rezervat",
       "notes": [
         "Continuă cu TK58 la 15:15; escală de 2h45 la Istanbul"
       ]
@@ -330,10 +339,10 @@
       "flightAware": "THY58",
       "departureLocal": "2027-01-01T15:15",
       "departureTimezone": "Europe/Istanbul",
-      "arrivalLocal": "2027-01-02T04:30",
+      "arrivalLocal": "2027-01-02T04:15",
       "arrivalTimezone": "Asia/Bangkok",
-      "status": "not_verified",
-      "statusRo": "De verificat",
+      "status": "confirmed",
+      "statusRo": "Rezervat",
       "notes": []
     },
     {
@@ -347,10 +356,11 @@
       "departureTimezone": "Asia/Bangkok",
       "arrivalLocal": "2027-01-05T10:30",
       "arrivalTimezone": "Asia/Singapore",
-      "status": "not_verified",
-      "statusRo": "De verificat",
+      "status": "confirmed",
+      "statusRo": "Rezervat",
       "notes": [
-        "Aeroport de plecare confirmat: Don Mueang (DMK)",
+        "Plecare: Don Mueang (DMK), Terminal 1",
+        "Sosire: Changi, Terminal 4",
         "Plecare de la hotel în jur de 03:00"
       ]
     },
@@ -365,9 +375,10 @@
       "departureTimezone": "Asia/Singapore",
       "arrivalLocal": "2027-01-08T17:40",
       "arrivalTimezone": "Asia/Bangkok",
-      "status": "not_verified",
-      "statusRo": "De verificat",
+      "status": "confirmed",
+      "statusRo": "Rezervat",
       "notes": [
+        "Plecare: Changi, Terminal 1",
         "Formalități de reintrare în Thailanda la sosire",
         "Hotel → Changi în jur de 12:45–13:15"
       ]
@@ -383,11 +394,10 @@
       "departureTimezone": "Asia/Bangkok",
       "arrivalLocal": "2027-01-18T15:50",
       "arrivalTimezone": "Europe/Istanbul",
-      "status": "not_verified",
-      "statusRo": "De verificat",
+      "status": "confirmed",
+      "statusRo": "Rezervat",
       "notes": [
         "Fiți la aeroport în jur de 06:00",
-        "Reverifică orele pe bilet",
         "Escală de o noapte la Istanbul: 16h30 până la TK1043, pe 19 ianuarie la 08:20"
       ]
     },
@@ -402,11 +412,9 @@
       "departureTimezone": "Europe/Istanbul",
       "arrivalLocal": "2027-01-19T08:40",
       "arrivalTimezone": "Europe/Bucharest",
-      "status": "not_verified",
-      "statusRo": "De verificat",
-      "notes": [
-        "Ora de sosire 08:40 este din orarul FlightAware (decembrie 2026); verific-o pe bilet"
-      ]
+      "status": "confirmed",
+      "statusRo": "Rezervat",
+      "notes": []
     }
   ],
   "days": [
@@ -425,7 +433,7 @@
       "place": "Bangkok",
       "theme": "Sosire și acomodare",
       "activities": [
-        "Aterizare BKK la 04:30",
+        "Aterizare BKK la 04:15",
         "Taxi/Grab la Villa Mungkala și odihnă",
         "Opțional Wat Saket după-amiaza",
         "Seara street food pe Yaowarat / Chinatown"
@@ -636,7 +644,7 @@
       "place": "Istanbul",
       "theme": "Întoarcere la București",
       "activities": [
-        "TK1043 IST 08:20 → OTP 08:40 (ora de sosire de verificat pe bilet)"
+        "TK1043 IST 08:20 → OTP 08:40"
       ],
       "intensity": "travel"
     }
@@ -657,7 +665,7 @@
     },
     {
       "date": "2027-01-05",
-      "route": "Hotel Bangkok → aeroport DMK",
+      "route": "Hotel Bangkok → aeroport DMK, Terminal 1",
       "mode": "ground",
       "recommended": "Taxi / Grab, plecare în jur de 03:00",
       "options": [
@@ -670,7 +678,7 @@
     },
     {
       "date": "2027-01-05",
-      "route": "Changi SIN → Park View Hotel (Bugis)",
+      "route": "Changi SIN, Terminal 4 → Park View Hotel (Bugis)",
       "mode": "ground",
       "recommended": "MRT prin Tanah Merah sau taxi",
       "options": [
@@ -683,7 +691,7 @@
     },
     {
       "date": "2027-01-08",
-      "route": "Hotel Singapore → Changi SIN",
+      "route": "Hotel Singapore → Changi SIN, Terminal 1",
       "mode": "ground",
       "recommended": "MRT",
       "options": [
@@ -792,30 +800,35 @@
       }
     ],
     "rulesToVerify": [
-      "Thai AirAsia: bază 7 kg bagaj de mână combinat per pasager, geantă principală max 56 × 36 × 23 cm, obiect personal max 40 × 30 × 10 cm",
-      "Scoot Economy: bază 10 kg bagaj de mână combinat per pasager, geantă principală max 54 × 38 × 23 cm, obiect personal max 40 × 30 × 10 cm",
+      "Thai AirAsia: bază 7 kg bagaj de mână combinat per pasager, geantă principală max 56 × 36 × 23 cm, obiect personal max 40 × 30 × 10 cm. Pe bilete: 7 kg de persoană, iar unul dintre voi are în plus Xtra Carry On; verificați în aplicația AirAsia ce greutate adaugă (calculatorul de mai sus folosește 7 kg)",
+      "Scoot Economy: bază 10 kg bagaj de mână combinat per pasager, geantă principală max 54 × 38 × 23 cm, obiect personal max 40 × 30 × 10 cm. Pe bilete: 10 kg de persoană incluse",
       "Orice depășire de dimensiune poate duce la predarea bagajului la poartă; nu presupune că micile depășiri sunt tolerate"
     ]
   },
   "checklist": [
     {
       "id": "check-tickets",
-      "label": "Verifică biletele de avion (toate cele 6 segmente), regulile de bagaje și valabilitatea pașapoartelor",
+      "label": "Verifică valabilitatea pașapoartelor și reverifică orele de zbor înainte de plecare",
       "done": false
     },
     {
       "id": "check-airasia",
-      "label": "Confirmă biletul Bangkok DMK → Singapore, 5 ianuarie, FD359",
+      "label": "Check-in online FD359, 5 ianuarie (DMK Terminal 1)",
       "done": false
     },
     {
       "id": "check-scoot",
-      "label": "Confirmă biletul Singapore → Krabi, 8 ianuarie, TR548",
+      "label": "Check-in online TR548, 8 ianuarie (Changi Terminal 1)",
       "done": false
     },
     {
       "id": "check-hotel-bkk",
-      "label": "Villa Mungkala: confirmă sosirea foarte devreme pe 2 ianuarie (06:30–07:00)",
+      "label": "Villa Mungkala: anunță sosirea pe 2 ianuarie la 06:30–07:00 (rezervarea începe pe 1) și plecarea pe 5 la 03:00",
+      "done": false
+    },
+    {
+      "id": "check-hotel-sin",
+      "label": "Park View Hotel: comunică ora estimată a sosirii; card de credit fizic la check-in",
       "done": false
     },
     {
@@ -907,9 +920,8 @@
   ],
   "assumptions": [
     "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore) și Khao Sok Green Mountain View. Hotelurile din Ao Nang și Phuket sunt de rezervat.",
-    "Zborurile sunt detalii de itinerar; emiterea biletelor nu este verificată pentru niciun segment.",
+    "Toate cele 6 segmente de zbor sunt rezervate, verificate pe bilete la 1 decembrie 2026; orele se pot schimba, deci reverificați înainte de plecare.",
     "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți.",
-    "Orele TK167 și sosirea TK1043 se reverifică pe bilet.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
     "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit.",
     "Dimensiunile genților Rab și Forclaz trebuie măsurate pe modelele fizice (lungimea Rab: 55 sau 65 cm?).",
@@ -952,7 +964,7 @@
       "recommended": "Joi, 31 decembrie, de acasă",
       "departureLocal": "2027-01-01T10:00",
       "departureTimezone": "Europe/Bucharest",
-      "arrivalLocal": "2027-01-02T04:30",
+      "arrivalLocal": "2027-01-02T04:15",
       "arrivalTimezone": "Asia/Bangkok"
     },
     {

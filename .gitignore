@@ -5,3 +5,11 @@ next-env.d.ts
 *.tsbuildinfo
 .env*
 .DS_Store
+
+# Never commit tickets, confirmations or scans
+*.pdf
+*.eml
+*.msg
+*.docx
+*.pkpass
+private/
