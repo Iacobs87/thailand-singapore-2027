@@ -17,8 +17,6 @@ export default function Dashboard() {
 
       <TripStatus />
 
-      <EntryForms />
-
       <SectionTitle>Traseu</SectionTitle>
       <ol className="grid gap-2 sm:grid-cols-5">
         {trip.destinations.map((d, i) => (
@@ -41,6 +39,8 @@ export default function Dashboard() {
           </li>
         ))}
       </ol>
+
+      <EntryForms />
 
       <div className="mt-6">
         <Note tone="warn">
