@@ -1,14 +1,9 @@
 import Link from "next/link";
-import { ChecklistProgress } from "@/components/ChecklistProgress";
 import { TripStatus } from "@/components/TripStatus";
-import { Card, Note, SectionTitle, StatusBadge } from "@/components/ui";
-import { eur, formatDate, trip } from "@/lib/trip";
+import { Note, SectionTitle, StatusBadge } from "@/components/ui";
+import { formatDate, trip } from "@/lib/trip";
 
 export default function Dashboard() {
-  const b = trip.budget;
-  const flightsToVerify = trip.flights.filter((f) => f.statusRo === "De verificat").length;
-  const hotelsToBook = trip.destinations.filter((d) => d.hotelStatus === "De rezervat").length;
-  const transfersToBook = trip.transfers.filter((t) => t.statusRo === "De rezervat").length;
   return (
     <>
       <section className="mb-5">
@@ -43,30 +38,6 @@ export default function Dashboard() {
           </li>
         ))}
       </ol>
-
-      <SectionTitle>Rezumat</SectionTitle>
-      <div className="grid gap-3 sm:grid-cols-3">
-        <Card>
-          <p className="text-sm text-stone-500">Buget estimat (2 pers.)</p>
-          <p className="mt-1 text-2xl font-semibold text-lagoon-900">~{eur(b.targetTotalEuro)}</p>
-          <p className="mt-1 text-xs text-stone-500">
-            Scenarii: {eur(b.scenarioEstimatesEuro.economy)} economic · {eur(b.scenarioEstimatesEuro.comfortable)} confortabil.
-            Fără zborurile Turkish Airlines. Nerecalculat după schimbarea rutei.
-          </p>
-          <Link href="/buget/" className="mt-2 inline-block text-sm text-lagoon-700 underline underline-offset-2">
-            Detalii buget
-          </Link>
-        </Card>
-        <ChecklistProgress />
-        <Card>
-          <p className="text-sm text-stone-500">De rezervat / verificat</p>
-          <p className="mt-1 text-2xl font-semibold text-amber-700">{hotelsToBook} hoteluri</p>
-          <p className="mt-1 text-xs text-stone-500">Plus {transfersToBook} transferuri rutiere de rezervat, {flightsToVerify} zboruri de verificat și activitățile nerezervate.</p>
-          <Link href="/de-verificat/" className="mt-2 inline-block text-sm text-lagoon-700 underline underline-offset-2">
-            Vezi lista
-          </Link>
-        </Card>
-      </div>
 
       <div className="mt-6">
         <Note tone="warn">
