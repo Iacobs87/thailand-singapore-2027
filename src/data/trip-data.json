@@ -842,11 +842,6 @@
       "url": "https://tdac.immigration.go.th/"
     },
     {
-      "id": "check-bag-turkish",
-      "label": "Verifică în Manage booking la Turkish Airlines dacă biletele EcoFly includ bagaj de cală",
-      "done": false
-    },
-    {
       "id": "check-bag",
       "label": "Cântărește bagajele de cabină (limita cea mai mică: 7 kg, AirAsia, 5 ianuarie)",
       "done": false
@@ -878,7 +873,7 @@
     "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
     "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit.",
-    "Bagajul de cală la Turkish Airlines nu apare în PDF-ul biletului. Dimensiunile bagajelor de cabină și totalul Xtra Carry On sunt reguli generale ale companiilor; reverificați înainte de zbor.",
+    "Dimensiunile bagajelor de cabină și totalul Xtra Carry On sunt reguli generale ale companiilor; reverificați înainte de zbor.",
     "Piața Lard Yai din 17 ianuarie depinde de program — verifică local.",
     "Datele de deschidere pentru TDAC și SG Arrival Card se verifică pe site-urile oficiale.",
     "Pe hartă, Ao Nang, Phuket și Cheow Lan Lake au poziții aproximative."
@@ -961,21 +956,19 @@
         {
           "who": "Persoana 1",
           "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
-          "checked": "Cală, tarif EcoFly:",
-          "checkedStatus": "De verificat"
+          "checked": "Bagaj de cală: 23 kg"
         },
         {
           "who": "Persoana 2",
           "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
-          "checked": "Cală, tarif EcoFly:",
-          "checkedStatus": "De verificat"
+          "checked": "Bagaj de cală: 23 kg"
         }
       ],
       "sizes": [
         "Bagaj de cabină: 55 × 40 × 23 cm",
         "Obiect personal: 40 × 30 × 15 cm"
       ],
-      "source": "Cabină: regula Turkish Airlines pentru Economy. Cala nu apare în PDF-ul biletului; se vede în Manage booking → Baggage.",
+      "source": "Cabină: regula Turkish Airlines pentru Economy. Cală: 23 kg de persoană.",
       "url": "https://www.turkishairlines.com/en-ro/any-questions/carry-on-baggage/"
     },
     {
@@ -1039,21 +1032,19 @@
         {
           "who": "Persoana 1",
           "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
-          "checked": "Cală, tarif EcoFly:",
-          "checkedStatus": "De verificat"
+          "checked": "Bagaj de cală: 23 kg"
         },
         {
           "who": "Persoana 2",
           "cabin": "1 bagaj de cabină, max 8 kg + 1 obiect personal, max 4 kg",
-          "checked": "Cală, tarif EcoFly:",
-          "checkedStatus": "De verificat"
+          "checked": "Bagaj de cală: 23 kg"
         }
       ],
       "sizes": [
         "Bagaj de cabină: 55 × 40 × 23 cm",
         "Obiect personal: 40 × 30 × 15 cm"
       ],
-      "source": "Cabină: regula Turkish Airlines pentru Economy. Cala nu apare în PDF-ul biletului; se vede în Manage booking → Baggage.",
+      "source": "Cabină: regula Turkish Airlines pentru Economy. Cală: 23 kg de persoană.",
       "url": "https://www.turkishairlines.com/en-ro/any-questions/carry-on-baggage/"
     }
   ]

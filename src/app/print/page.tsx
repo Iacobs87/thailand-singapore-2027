@@ -29,7 +29,7 @@ export default function Print() {
                 {f.airline} {f.flightNumber} — {f.route}
                 {baggageFor(f.id)?.persons.map((p) => (
                   <span key={p.who} className="block text-xs text-stone-500">
-                    {p.who}: {p.cabin}; cală: {(p.checkedStatus ?? p.checked).toLowerCase()}
+                    {p.who}: {p.cabin}; {p.checked.toLowerCase()}
                   </span>
                 ))}
               </td>

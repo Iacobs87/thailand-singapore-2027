@@ -15,7 +15,7 @@ export default function Bagaje() {
 
       <Note tone="warn">
         <strong>Limita care contează:</strong> pe zborul AirAsia din 5 ianuarie, Persoana 2 are doar 7 kg în total, iar biletele AirAsia și
-        Scoot nu au bagaj de cală. Dacă luați o valiză de cală la Turkish, trebuie adăugată separat și la AirAsia și la Scoot.
+        Scoot nu au bagaj de cală. Cele 23 kg de la Turkish nu se aplică acolo: o valiză de cală trebuie adăugată separat la AirAsia și la Scoot.
       </Note>
 
       <div className="mt-4 space-y-3">
