@@ -10,7 +10,7 @@ export default function Harta() {
     <>
       <PageTitle
         title="Hartă și traseu"
-        subtitle="Pinii arată hotelurile rezervate; Ao Nang, Phuket și Cheow Lan Lake sunt aproximative. Harta are nevoie de internet; linkurile Google Maps de mai jos funcționează oricând."
+        subtitle="Pinii arată hotelurile rezervate; Phuket și Cheow Lan Lake sunt aproximative. Harta are nevoie de internet; linkurile Google Maps de mai jos funcționează oricând."
       />
       <TripMap />
 

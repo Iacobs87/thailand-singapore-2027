@@ -110,11 +110,9 @@
       "checkIn": "2027-01-08",
       "checkOut": "2027-01-12",
       "nights": 4,
-      "hotelStatus": "De rezervat",
-      "coordinates": [8.0326, 98.825],
-      "suggestedAreas": [
-        "Ao Nang aproape de plajă și restaurante"
-      ],
+      "hotelStatus": "Rezervat",
+      "coordinates": [8.047833, 98.859883],
+      "suggestedAreas": [],
       "highlights": [
         "Railay și Phra Nang",
         "Dragon Crest / Khao Ngon Nak",
@@ -122,12 +120,26 @@
         "Hong Islands"
       ],
       "logistics": [
+        "Hotelul e în Sai Thai, la aprox. 4 km în linie dreaptă de centrul Ao Nang: Grab sau taxi până la plajă și la bărcile spre Railay",
         "Long-tail boat din Ao Nang spre Railay",
         "Transfer rutier spre Khao Sok pe 12 ianuarie; operator de stabilit"
       ],
       "notes": [
-        "Sosire probabil spre seară; nu programa excursie pe 8 ianuarie"
-      ]
+        "Sosire probabil spre seară; nu programa excursie pe 8 ianuarie",
+        "Check-in până la 23:00: anunțați hotelul dacă zborul din 8 ianuarie întârzie mult"
+      ],
+      "hotel": {
+        "name": "Thip Siam Village",
+        "address": "318 Moo 5 Tambon Saithai, Ao Nang, Mueang Krabi, Krabi 81000, Thailand",
+        "checkInTime": "14:00–23:00",
+        "checkOutTime": "până la 12:00",
+        "details": [
+          "Bungalow cu vedere la grădină, nefumători",
+          "Aer condiționat, frigider, plasă de țânțari, Wi-Fi peste tot",
+          "Mesele nu sunt incluse",
+          "Nerambursabil; datele nu se pot modifica"
+        ]
+      }
     },
     {
       "id": "khaosok",
@@ -511,7 +523,7 @@
         "Dimineață în Singapore și check-out",
         "TR548 SIN 16:50 → KBV 17:40",
         "Formalități de reintrare în Thailanda",
-        "Taxi/transfer la Ao Nang, sosire seara"
+        "Taxi/transfer la Thip Siam Village, sosire seara"
       ],
       "intensity": "travel"
     },
@@ -704,7 +716,7 @@
     },
     {
       "date": "2027-01-08",
-      "route": "Krabi Airport KBV → hotel Ao Nang",
+      "route": "Aeroport Krabi KBV → Thip Siam Village (Ao Nang)",
       "mode": "ground",
       "recommended": "Taxi",
       "options": [
@@ -718,7 +730,7 @@
     },
     {
       "date": "2027-01-12",
-      "route": "Hotel Ao Nang → Khao Sok Green Mountain View",
+      "route": "Hotel Ao Nang (Thip Siam Village) → Khao Sok Green Mountain View",
       "mode": "ground",
       "recommended": "Transfer rutier, plecare 08:30–09:00",
       "options": [
@@ -778,11 +790,6 @@
     {
       "id": "check-hotel-sin",
       "label": "Park View Hotel: comunică ora estimată a sosirii; card de credit fizic la check-in",
-      "done": false
-    },
-    {
-      "id": "check-hotel-aonang",
-      "label": "Rezervă hotelul din Ao Nang (8–12 ianuarie)",
       "done": false
     },
     {
@@ -868,7 +875,7 @@
     }
   ],
   "assumptions": [
-    "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore) și Khao Sok Green Mountain View. Hotelurile din Ao Nang și Phuket sunt de rezervat.",
+    "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore), Thip Siam Village (Ao Nang) și Khao Sok Green Mountain View. Hotelul din Phuket este de rezervat.",
     "Toate cele 6 segmente de zbor sunt rezervate, verificate pe bilete la 1 decembrie 2026; orele se pot schimba, deci reverificați înainte de plecare.",
     "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
@@ -876,7 +883,7 @@
     "Dimensiunile bagajelor de cabină și totalul Xtra Carry On sunt reguli generale ale companiilor; reverificați înainte de zbor.",
     "Piața Lard Yai din 17 ianuarie depinde de program — verifică local.",
     "Datele de deschidere pentru TDAC și SG Arrival Card se verifică pe site-urile oficiale.",
-    "Pe hartă, Ao Nang, Phuket și Cheow Lan Lake au poziții aproximative."
+    "Pe hartă, Phuket și Cheow Lan Lake au poziții aproximative."
   ],
   "officialLinks": [
     {
