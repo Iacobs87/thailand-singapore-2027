@@ -32,6 +32,8 @@ export function TripMap() {
       mapRef.current = map;
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 18,
+        // OSM refuses tiles without a Referer; send only the origin (the rest of the site is no-referrer).
+        referrerPolicy: "strict-origin",
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
       }).addTo(map);
 
