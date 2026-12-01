@@ -6,7 +6,7 @@
   "dates": {
     "departureFromRomania": "2027-01-01",
     "firstDestinationArrival": "2027-01-02",
-    "returnFlightDate": "2027-01-18",
+    "returnFlightDate": "2027-01-19",
     "nights": 17
   },
   "preferences": [
@@ -397,25 +397,26 @@
       "estimatedUsdPerPerson": null,
       "notes": [
         "Fiți la aeroport în jur de 06:00",
-        "Reverifică orele pe bilet"
+        "Reverifică orele pe bilet",
+        "Escală de o noapte la Istanbul: 16h30 până la TK1043, pe 19 ianuarie la 08:20"
       ]
     },
     {
-      "id": "tk1045",
-      "date": "2027-01-18",
+      "id": "tk1043",
+      "date": "2027-01-19",
       "route": "Istanbul IST → București OTP",
       "airline": "Turkish Airlines",
-      "flightNumber": "TK1045",
-      "flightAware": "THY1045",
-      "departureLocal": "2027-01-18T19:55",
+      "flightNumber": "TK1043",
+      "flightAware": "THY1043",
+      "departureLocal": "2027-01-19T08:20",
       "departureTimezone": "Europe/Istanbul",
-      "arrivalLocal": "2027-01-18T20:15",
+      "arrivalLocal": "2027-01-19T08:40",
       "arrivalTimezone": "Europe/Bucharest",
       "status": "not_verified",
       "statusRo": "De verificat",
       "estimatedUsdPerPerson": null,
       "notes": [
-        "Reverifică orele pe bilet"
+        "Ora de sosire 08:40 este din orarul FlightAware (decembrie 2026); verific-o pe bilet"
       ]
     }
   ],
@@ -633,11 +634,20 @@
     {
       "date": "2027-01-18",
       "place": "Plecare din Phuket",
-      "theme": "Întoarcere",
+      "theme": "Phuket → Istanbul",
       "activities": [
         "La aeroportul HKT în jur de 06:00",
         "TK167 HKT 08:55 → IST 15:50",
-        "TK1045 IST 19:55 → OTP 20:15"
+        "Noapte la Istanbul, escală de 16h30 (cazare de stabilit)"
+      ],
+      "intensity": "travel"
+    },
+    {
+      "date": "2027-01-19",
+      "place": "Istanbul",
+      "theme": "Întoarcere la București",
+      "activities": [
+        "TK1043 IST 08:20 → OTP 08:40 (ora de sosire de verificat pe bilet)"
       ],
       "intensity": "travel"
     }
@@ -985,12 +995,23 @@
       "id": "check-hkt-transfer",
       "label": "Rezervă transfer matinal la aeroportul Phuket pentru 18 ianuarie",
       "done": false
+    },
+    {
+      "id": "check-istanbul-night",
+      "label": "Istanbul, noaptea 18–19 ianuarie: cazare (întreabă Turkish Airlines dacă biletul include hotel la escală)",
+      "done": false
+    },
+    {
+      "id": "check-istanbul-bags",
+      "label": "Întreabă la check-in în Phuket dacă bagajele merg direct la București sau se ridică la Istanbul",
+      "done": false
     }
   ],
   "assumptions": [
     "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore) și Khao Sok Green Mountain View. Hotelurile din Ao Nang și Phuket sunt de rezervat.",
     "Zborurile sunt detalii de itinerar; emiterea biletelor nu este verificată pentru niciun segment.",
-    "Orele TK167 și TK1045 se reverifică pe bilet.",
+    "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți sau în buget.",
+    "Orele TK167 și sosirea TK1043 se reverifică pe bilet.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
     "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit, iar costurile lor nu sunt estimate.",
     "Toate costurile sunt estimări de planificare; ținta de buget nu a fost recalculată după schimbarea rutei.",

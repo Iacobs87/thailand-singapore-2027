@@ -41,7 +41,8 @@ export default function Dashboard() {
 
       <div className="mt-6">
         <Note tone="warn">
-          <strong>18 ianuarie:</strong> zborul din Phuket pleacă la 08:55 — fiți la aeroport în jur de 06:00.
+          <strong>18 ianuarie:</strong> zborul din Phuket pleacă la 08:55 — fiți la aeroport în jur de 06:00. Noaptea o petreceți la Istanbul, iar
+          zborul spre București e pe <strong>19 ianuarie</strong>, la 08:20.
         </Note>
       </div>
     </>

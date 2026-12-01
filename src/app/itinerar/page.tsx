@@ -18,7 +18,7 @@ export default function Itinerar() {
     <>
       <PageTitle
         title="Itinerar zi cu zi"
-        subtitle={`${trip.days.length} zile, de la plecare (1 ian.) până la zborul de întoarcere (18 ian.). Orele sunt locale destinației.`}
+        subtitle={`${trip.days.length} zile, de la plecare (1 ian.) până la zborul de întoarcere (19 ian.). Orele sunt locale destinației.`}
       />
 
       <Card className="mb-5">

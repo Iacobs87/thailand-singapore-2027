@@ -91,8 +91,11 @@ export function destinationForDate(iso: string) {
   return trip.destinations.find((d) => iso >= arrivalOf(d) && iso < d.checkOut);
 }
 
+/** Days outside any stay: local zone of that day's first departure. */
+const TRANSIT_TZ: Record<string, Timezone> = Object.fromEntries([...trip.flights].reverse().map((f) => [f.date, f.departureTimezone]));
+
 export function timezoneForDay(day: Day): Timezone {
-  return destinationForDate(day.date)?.timezone ?? (day.date === trip.dates.departureFromRomania ? "Europe/Bucharest" : "Asia/Bangkok");
+  return destinationForDate(day.date)?.timezone ?? TRANSIT_TZ[day.date] ?? "Asia/Bangkok";
 }
 
 export function eur(n: number): string {
