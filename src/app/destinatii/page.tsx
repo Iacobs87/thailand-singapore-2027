@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Card, ExtLink, Note, PageTitle, StatusBadge } from "@/components/ui";
-import { formatDate, mapsLink, mapsSearch, trip, TZ_LABEL } from "@/lib/trip";
+import { formatDate, hotelMapsLink, mapsLink, mapsSearch, trip, TZ_LABEL } from "@/lib/trip";
 
 export const metadata: Metadata = { title: "Destinații" };
 
@@ -45,6 +45,12 @@ export default function Destinatii() {
                           🏨 {d.hotel.url ? <ExtLink href={d.hotel.url}>{d.hotel.name}</ExtLink> : d.hotel.name}
                         </p>
                         <p className="text-stone-600">{d.hotel.address}</p>
+                        <p className="my-1 flex flex-wrap gap-x-3">
+                          <span>
+                            📍 <ExtLink href={hotelMapsLink(d)}>Hotelul în Google Maps</ExtLink>
+                          </span>
+                          <ExtLink href={mapsLink(d.coordinates[0], d.coordinates[1])}>Punct GPS</ExtLink>
+                        </p>
                         {d.hotel.checkInTime && <p>Check-in: {d.hotel.checkInTime}</p>}
                         {d.hotel.checkOutTime && <p>Check-out: {d.hotel.checkOutTime}</p>}
                         <ul className="mt-1 space-y-0.5 text-stone-600">
@@ -82,9 +88,11 @@ export default function Destinatii() {
                       ))}
                       <li className="text-stone-500">🕒 {TZ_LABEL[d.timezone]}</li>
                     </ul>
-                    <p className="mt-2 text-sm">
-                      <ExtLink href={mapsLink(d.coordinates[0], d.coordinates[1])}>Deschide în Google Maps</ExtLink>
-                    </p>
+                    {!d.hotel && (
+                      <p className="mt-2 text-sm">
+                        <ExtLink href={mapsLink(d.coordinates[0], d.coordinates[1])}>Zona în Google Maps</ExtLink>
+                      </p>
+                    )}
                   </div>
                 </div>
                 {d.notes.length > 0 && (

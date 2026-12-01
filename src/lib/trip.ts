@@ -102,6 +102,11 @@ export function mapsLink(lat: number, lng: number): string {
   return `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
 }
 
+/** Booked hotel by name and town; Google resolves this better than the long Thai addresses. */
+export function hotelMapsLink(d: Destination): string {
+  return d.hotel ? mapsSearch(`${d.hotel.name}, ${d.name.split(" / ").pop()}, ${d.country}`) : mapsLink(d.coordinates[0], d.coordinates[1]);
+}
+
 export function mapsSearch(q: string): string {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 }

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { ActivityBadge, Card, ExtLink, Note, PageTitle, SectionTitle, StatusBadge } from "@/components/ui";
-import { formatDate, trip } from "@/lib/trip";
+import { formatDate, hotelMapsLink, trip } from "@/lib/trip";
 
 export const metadata: Metadata = { title: "De verificat" };
 
@@ -25,7 +25,7 @@ export default function DeVerificat() {
             .map((d) => (
               <li key={d.id} className="flex items-center justify-between gap-2 py-2 text-sm">
                 <span>
-                  {d.hotel?.name} — {d.name}, {d.nights} nopți
+                  {d.hotel?.name} — {d.name}, {d.nights} nopți · <ExtLink href={hotelMapsLink(d)}>Google Maps</ExtLink>
                 </span>
                 <StatusBadge status={d.hotelStatus} />
               </li>

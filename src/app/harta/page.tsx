@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Card, ExtLink, PageTitle, SectionTitle } from "@/components/ui";
-import { formatDate, mapsLink, mapsSearch, trip } from "@/lib/trip";
+import { formatDate, hotelMapsLink, mapsLink, trip } from "@/lib/trip";
 import { TripMap } from "./TripMap";
 
 export const metadata: Metadata = { title: "Hartă" };
@@ -28,7 +28,7 @@ export default function Harta() {
                   {formatDate(d.checkIn, true)} → {formatDate(d.checkOut, true)}
                 </span>
               </span>
-              <ExtLink href={d.hotel ? mapsSearch(`${d.hotel.name}, ${d.hotel.address}`) : mapsLink(d.coordinates[0], d.coordinates[1])}>Maps</ExtLink>
+              <ExtLink href={hotelMapsLink(d)}>Maps</ExtLink>
             </Card>
           </li>
         ))}
