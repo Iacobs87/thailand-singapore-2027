@@ -939,5 +939,49 @@
   "disclaimer": "Plan personal: doar elementele marcate „Rezervat” sunt confirmate. Orele de transport și regulile de intrare se verifică la sursele oficiale înainte de cumpărare și călătorie.",
   "safety": {
     "scooter": "Scuterul este opțional, doar ziua și pe vreme bună; nu e mijloc de transfer. Verificați categoria corectă de permis pentru motocicletă, permisul internațional recunoscut în Thailanda, acoperirea asigurării (închiriere și călătorie), casca și starea drumului."
-  }
+  },
+  "entryForms": [
+    {
+      "checklistId": "check-tdac-1",
+      "flag": "🇹🇭",
+      "country": "Thailanda",
+      "title": "TDAC, prima intrare",
+      "subtitle": "Thailand Digital Arrival Card, sosire la Bangkok",
+      "url": "https://tdac.immigration.go.th/",
+      "windowStart": "2026-12-31",
+      "recommended": "Joi, 31 decembrie, de acasă",
+      "departureLocal": "2027-01-01T10:00",
+      "departureTimezone": "Europe/Bucharest",
+      "arrivalLocal": "2027-01-02T04:30",
+      "arrivalTimezone": "Asia/Bangkok"
+    },
+    {
+      "checklistId": "check-sg-arrival",
+      "flag": "🇸🇬",
+      "country": "Singapore",
+      "title": "SG Arrival Card",
+      "subtitle": "Cu declarația de sănătate electronică",
+      "url": "https://eservices.ica.gov.sg/sgarrivalcard/",
+      "windowStart": "2027-01-03",
+      "recommended": "Duminică, 3 ianuarie, cel târziu luni seara (plecați la 03:00 marți)",
+      "departureLocal": "2027-01-05T07:00",
+      "departureTimezone": "Asia/Bangkok",
+      "arrivalLocal": "2027-01-05T10:30",
+      "arrivalTimezone": "Asia/Singapore"
+    },
+    {
+      "checklistId": "check-tdac-2",
+      "flag": "🇹🇭",
+      "country": "Thailanda",
+      "title": "TDAC, a doua intrare",
+      "subtitle": "Formular nou, pentru reintrarea prin Krabi",
+      "url": "https://tdac.immigration.go.th/",
+      "windowStart": "2027-01-06",
+      "recommended": "Miercuri, 6 ianuarie, cel târziu joi seara",
+      "departureLocal": "2027-01-08T16:50",
+      "departureTimezone": "Asia/Singapore",
+      "arrivalLocal": "2027-01-08T17:40",
+      "arrivalTimezone": "Asia/Bangkok"
+    }
+  ]
 }

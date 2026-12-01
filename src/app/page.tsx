@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EntryForms } from "@/components/EntryForms";
 import { TripStatus } from "@/components/TripStatus";
 import { Note, SectionTitle, StatusBadge } from "@/components/ui";
 import { formatDate, trip } from "@/lib/trip";
@@ -15,6 +16,8 @@ export default function Dashboard() {
       </section>
 
       <TripStatus />
+
+      <EntryForms />
 
       <SectionTitle>Traseu</SectionTitle>
       <ol className="grid gap-2 sm:grid-cols-5">

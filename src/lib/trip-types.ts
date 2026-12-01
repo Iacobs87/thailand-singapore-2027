@@ -121,6 +121,22 @@ export interface ChecklistItem {
   url?: string;
 }
 
+/** Online arrival form. checklistId links its tick to the checklist. */
+export interface EntryForm {
+  checklistId: string;
+  flag: string;
+  country: string;
+  title: string;
+  subtitle: string;
+  url: string;
+  windowStart: string;
+  recommended: string;
+  departureLocal: string;
+  departureTimezone: Timezone;
+  arrivalLocal: string;
+  arrivalTimezone: Timezone;
+}
+
 export interface TripData {
   schemaVersion: string;
   title: string;
@@ -137,6 +153,7 @@ export interface TripData {
   transfers: Transfer[];
   luggage: Luggage;
   checklist: ChecklistItem[];
+  entryForms: EntryForm[];
   assumptions: string[];
   officialLinks: { label: string; url: string }[];
   disclaimer: string;
