@@ -1,7 +1,6 @@
 export type StatusRo = "Planificat" | "Rezervat" | "De rezervat" | "De verificat";
 export type ActivityStatus = "Ales, nerezervat" | "Planificat, nerezervat";
 export type Intensity = "travel" | "relaxed" | "balanced" | "active";
-export type Range = [number, number];
 export type LatLng = [number, number];
 export type Timezone = "Asia/Bangkok" | "Asia/Singapore" | "Europe/Istanbul" | "Europe/Bucharest";
 
@@ -62,8 +61,6 @@ export interface Flight {
   arrivalTimezone: Timezone;
   status: string;
   statusRo: StatusRo;
-  estimatedUsdPerPerson: number | null;
-  estimatedUsdForTwo?: number;
   notes?: string[];
 }
 
@@ -86,27 +83,8 @@ export interface Transfer {
   recommended: string;
   options: string[];
   durationDoorToDoor: string;
-  /** null = no estimate yet */
-  costEuroForTwo: Range | null;
   status: string;
   statusRo: StatusRo;
-}
-
-export interface Budget {
-  currency: "EUR";
-  forTravelers: number;
-  excludes: string[];
-  targetTotalEuro: number;
-  targetBreakdownEuro: Record<string, number>;
-  scenarioEstimatesEuro: { economy: number; comfortable: number };
-  accommodationByDestinationEuro: Partial<Record<string, { nights: number; perRoomNight: Range; total: Range }>>;
-  foodEuroForTwoByDestination: Partial<Record<string, Range>>;
-  activitiesEuroForTwoByDestination: Partial<Record<string, Range>>;
-  regionalFlightsQuotedUsdForTwo: { airAsia: number; scoot: number; total: number };
-  mainTransferBudgetEuroForTwo: { low: number; high: number };
-  localTransportAndExcursionsBudgetEuroForTwo: { low: number; high: number };
-  defaultExchangeRates: { note: string; EURperUSD: number; EURperTHB: number; EURperSGD: number };
-  notes: string[];
 }
 
 export interface Bag {
@@ -157,7 +135,6 @@ export interface TripData {
   flights: Flight[];
   days: Day[];
   transfers: Transfer[];
-  budget: Budget;
   luggage: Luggage;
   checklist: ChecklistItem[];
   assumptions: string[];

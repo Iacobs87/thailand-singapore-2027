@@ -175,7 +175,7 @@ function DataTransfer() {
   return (
     <Card>
       <p className="text-sm text-stone-600">
-        Exportați un fișier cu bifele, notițele, bugetul, cheltuielile și bagajele, trimiteți-l pe celălalt telefon și importați-l acolo.
+        Exportați un fișier cu bifele, notițele și bagajele, trimiteți-l pe celălalt telefon și importați-l acolo.
         Importul înlocuiește datele de pe acel telefon.
       </p>
       <div className="mt-3 flex flex-wrap gap-2">

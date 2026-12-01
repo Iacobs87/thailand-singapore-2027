@@ -1,6 +1,6 @@
 # Thailanda & Singapore — ianuarie 2027
 
-Personal travel companion for two: itinerary, transport, budget, destinations, luggage checks, checklist, map.
+Personal travel companion for two: itinerary, transport, destinations, luggage checks, checklist, map.
 Romanian UI, static site (no backend), works on a phone and keeps visited pages available offline.
 
 ## Edit the trip
@@ -8,12 +8,13 @@ Romanian UI, static site (no backend), works on a phone and keeps visited pages 
 Everything comes from **`src/data/trip-data.json`**. Types are in `src/lib/trip-types.ts`.
 
 - `hotel` on a destination holds public details only (name, address, public link). Never add booking numbers, PINs, names, receipts or amounts paid.
+- No prices or costs anywhere on the site (kept separately, on purpose).
 - `activityStatus` on a day marks activities that are chosen but not booked.
 - Bought a ticket or booked a hotel? Change `statusRo` (flights, transfers) or `hotelStatus` (destinations) to `"Rezervat"`.
 - Times are destination-local strings (`"2027-01-05T07:00"`) plus a timezone; flight durations are computed with the timezone offset.
 - Push to `main` and the site redeploys in ~1 minute.
 
-Checklist ticks, notes, budget edits, expenses and bag measurements are stored in each phone's browser (`localStorage`).
+Checklist ticks, notes and bag measurements are stored in each phone's browser (`localStorage`).
 They don't sync automatically — use **Checklist → Exportă / Importă** to copy them between phones.
 
 ## Run locally
@@ -45,7 +46,7 @@ On the phone, open the link and use "Add to Home screen" for an app-like icon.
 ```
 src/data/trip-data.json   single source of truth
 src/lib/                  types, helpers (timezones, formatting), localStorage hook
-src/app/<page>/           one folder per page (itinerar, transport, buget, destinatii, bagaje, checklist, harta, de-verificat, print)
+src/app/<page>/           one folder per page (itinerar, transport, destinatii, bagaje, checklist, harta, de-verificat, print)
 public/sw.js              offline cache
 ```
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Card, ExtLink, Note, PageTitle, StatusBadge } from "@/components/ui";
-import { formatDate, mapsLink, mapsSearch, rangeEur, trip, TZ_LABEL } from "@/lib/trip";
+import { formatDate, mapsLink, mapsSearch, trip, TZ_LABEL } from "@/lib/trip";
 
 export const metadata: Metadata = { title: "Destinații" };
 
@@ -19,7 +19,6 @@ export default function Destinatii() {
       <PageTitle title="Destinații" subtitle="Cazarea, ce vedeți și cum vă deplasați. Hotelurile din Ao Nang și Phuket sunt încă de rezervat." />
       <div className="space-y-4">
         {trip.destinations.map((d, i) => {
-          const acc = trip.budget.accommodationByDestinationEuro[d.id];
           return (
             <section key={d.id} id={d.id} className="scroll-mt-28">
               <Card className="overflow-hidden p-0 sm:p-0">
@@ -66,7 +65,6 @@ export default function Destinatii() {
                       <span>Hotel:</span>
                       <StatusBadge status={d.hotelStatus} />
                     </div>
-                    {acc && !d.hotel && <p className="mt-1 text-xs text-stone-500">Estimare cazare: {rangeEur(acc.total)} total</p>}
                   </div>
                   <div>
                     <h3 className="mb-1 text-sm font-semibold text-lagoon-900">Ce vedeți</h3>

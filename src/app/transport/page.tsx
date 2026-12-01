@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { StatusLinks } from "@/components/StatusLinks";
 import { Card, ExtLink, Note, PageTitle, SectionTitle, StatusBadge } from "@/components/ui";
-import { flightDuration, formatDate, rangeEur, timeOf, trip, TZ_LABEL } from "@/lib/trip";
+import { flightDuration, formatDate, timeOf, trip, TZ_LABEL } from "@/lib/trip";
 
 export const metadata: Metadata = { title: "Transport" };
 
 export default function Transport() {
-  const totalLo = trip.transfers.reduce((s, t) => s + (t.costEuroForTwo?.[0] ?? 0), 0);
-  const totalHi = trip.transfers.reduce((s, t) => s + (t.costEuroForTwo?.[1] ?? 0), 0);
   return (
     <>
       <PageTitle
@@ -54,15 +52,6 @@ export default function Transport() {
                 </div>
               </dl>
               <StatusLinks flight={f} />
-              {f.estimatedUsdForTwo != null && (
-                <p className="mt-2 text-sm">
-                  Cotație estimată:{" "}
-                  <strong>
-                    USD {f.estimatedUsdPerPerson}/pers. (USD {f.estimatedUsdForTwo} pentru 2)
-                  </strong>{" "}
-                  <span className="text-stone-500">— nu e preț de rezervare</span>
-                </p>
-              )}
               {f.notes && f.notes.length > 0 && (
                 <ul className="mt-2 space-y-0.5 text-sm text-stone-600">
                   {f.notes.map((n) => (
@@ -95,7 +84,7 @@ export default function Transport() {
               </div>
               <StatusBadge status={t.statusRo} />
             </div>
-            <dl className="mt-2 grid gap-2 text-sm sm:grid-cols-3">
+            <dl className="mt-2 grid gap-2 text-sm sm:grid-cols-2">
               <div>
                 <dt className="text-xs text-stone-500">Recomandat</dt>
                 <dd>{t.recommended}</dd>
@@ -104,25 +93,16 @@ export default function Transport() {
                 <dt className="text-xs text-stone-500">Ușă la ușă</dt>
                 <dd className="font-medium">{t.durationDoorToDoor}</dd>
               </div>
-              <div>
-                <dt className="text-xs text-stone-500">Cost estimat (2 pers.)</dt>
-                <dd className="font-medium">{rangeEur(t.costEuroForTwo)}</dd>
-              </div>
             </dl>
             <p className="mt-2 text-sm text-stone-600">Variante: {t.options.join(" · ")}</p>
             {t.statusRo === "De rezervat" && (
               <div className="mt-2">
-                <Note tone="warn">Operatorul și costul sunt de stabilit; transferul nu este rezervat.</Note>
+                <Note tone="warn">Operatorul este de stabilit; transferul nu este rezervat.</Note>
               </div>
             )}
           </Card>
         ))}
       </div>
-      <p className="mt-3 text-sm text-stone-600">
-        Total estimat transferuri (fără zboruri): <strong>{rangeEur([totalLo, totalHi])}</strong> pentru 2 persoane. Nu include
-        transferurile din 12 și 15 ianuarie, care nu au încă o estimare.
-      </p>
-
       <div className="mt-3 space-y-2">
         <Note>
           <strong>14 ianuarie:</strong> Cheow Lan Lake este o excursie organizată de o zi (07:30–08:00 → 17:00–18:00), cu întoarcere la

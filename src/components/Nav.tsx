@@ -6,7 +6,6 @@ export const NAV_ITEMS = [
   { href: "/", label: "Acasă", icon: "🏠" },
   { href: "/itinerar/", label: "Itinerar", icon: "📅" },
   { href: "/transport/", label: "Transport", icon: "✈️" },
-  { href: "/buget/", label: "Buget", icon: "💶" },
   { href: "/destinatii/", label: "Destinații", icon: "🏝️" },
   { href: "/bagaje/", label: "Bagaje", icon: "🎒" },
   { href: "/checklist/", label: "Checklist", icon: "✅" },

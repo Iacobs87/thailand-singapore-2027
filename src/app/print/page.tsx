@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { PrintButton } from "./PrintButton";
-import { BUDGET_LABELS, dayNumber, eur, flightDuration, formatDate, rangeEur, timeOf, trip } from "@/lib/trip";
+import { dayNumber, flightDuration, formatDate, timeOf, trip } from "@/lib/trip";
 
 export const metadata: Metadata = { title: "Itinerar printabil" };
 
 export default function Print() {
-  const b = trip.budget;
   return (
     <article className="text-sm">
       <div className="no-print mb-4 flex items-center justify-between">
@@ -81,32 +80,11 @@ export default function Print() {
                 <span className="block text-stone-500">{t.recommended}</span>
               </td>
               <td className="py-1 pr-2">{t.durationDoorToDoor}</td>
-              <td className="py-1 pr-2 whitespace-nowrap">{rangeEur(t.costEuroForTwo)}</td>
               <td className="py-1">{t.statusRo}</td>
             </tr>
           ))}
         </tbody>
       </table>
-
-      <h2 className="mt-5 border-b pb-1 text-lg font-semibold">Buget (estimare, 2 persoane)</h2>
-      <table className="mt-2 w-full max-w-md">
-        <tbody>
-          {Object.entries(b.targetBreakdownEuro).map(([k, v]) => (
-            <tr key={k} className="border-b border-stone-100">
-              <td className="py-1">{BUDGET_LABELS[k] ?? k}</td>
-              <td className="py-1 text-right tabular-nums">{eur(v)}</td>
-            </tr>
-          ))}
-          <tr className="font-semibold">
-            <td className="py-1">Total țintă</td>
-            <td className="py-1 text-right tabular-nums">{eur(b.targetTotalEuro)}</td>
-          </tr>
-        </tbody>
-      </table>
-      <p className="mt-1 text-stone-600">
-        Scenarii: {eur(b.scenarioEstimatesEuro.economy)} – {eur(b.scenarioEstimatesEuro.comfortable)}. Zboruri regionale cotate separat: USD{" "}
-        {b.regionalFlightsQuotedUsdForTwo.total} pentru 2 (incluse în Transport). Exclus: {b.excludes.join(", ")}.
-      </p>
 
       <h2 className="mt-5 border-b pb-1 text-lg font-semibold">De verificat</h2>
       <ul className="mt-2 list-disc pl-5">

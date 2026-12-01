@@ -98,32 +98,6 @@ export function timezoneForDay(day: Day): Timezone {
   return destinationForDate(day.date)?.timezone ?? TRANSIT_TZ[day.date] ?? "Asia/Bangkok";
 }
 
-export function eur(n: number): string {
-  return new Intl.NumberFormat("ro-RO", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
-}
-
-export function money(n: number, currency: string): string {
-  return new Intl.NumberFormat("ro-RO", {
-    style: "currency",
-    currency,
-    maximumFractionDigits: currency === "THB" ? 0 : 2,
-  }).format(n);
-}
-
-export function rangeEur(range: [number, number] | null | undefined): string {
-  if (!range) return "fără estimare";
-  const [lo, hi] = range;
-  return `${eur(lo)} – ${eur(hi)}`;
-}
-
-export const BUDGET_LABELS: Record<string, string> = {
-  accommodation: "Cazare",
-  foodAndDrinks: "Mâncare și băuturi",
-  activitiesAndEntertainment: "Activități și distracție",
-  transportIncludingRegionalFlights: "Transport (incl. zboruri regionale)",
-  miscellaneous: "Diverse",
-};
-
 export function mapsLink(lat: number, lng: number): string {
   return `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
 }

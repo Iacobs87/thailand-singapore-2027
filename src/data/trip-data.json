@@ -54,7 +54,6 @@
         "details": [
           "Cameră dublă standard, pat queen",
           "Noaptea de 1 ianuarie este inclusă, pentru sosirea foarte devreme pe 2 ianuarie",
-          "Plata la proprietate",
           "Anulare gratuită până pe 24 decembrie 2026 (ora locală)"
         ]
       }
@@ -79,8 +78,7 @@
         "Southern Ridges + Henderson Waves"
       ],
       "logistics": [
-        "MRT prin Tanah Merah sau taxi de la Changi spre Bugis",
-        "Plata contactless în transportul public; verifică înainte"
+        "MRT prin Tanah Merah sau taxi de la Changi spre Bugis"
       ],
       "notes": [
         "Ianuarie poate fi ploios; păstrează alternative indoor"
@@ -94,8 +92,7 @@
         "details": [
           "Cameră standard double/twin, fără fereastră",
           "Mic dejun inclus",
-          "Nerambursabil",
-          "Garanție rambursabilă de 200 SGD la sosire"
+          "Nerambursabil"
         ]
       }
     },
@@ -320,7 +317,6 @@
       "arrivalTimezone": "Europe/Istanbul",
       "status": "not_verified",
       "statusRo": "De verificat",
-      "estimatedUsdPerPerson": null,
       "notes": [
         "Continuă cu TK58 la 15:15; escală de 2h45 la Istanbul"
       ]
@@ -338,7 +334,6 @@
       "arrivalTimezone": "Asia/Bangkok",
       "status": "not_verified",
       "statusRo": "De verificat",
-      "estimatedUsdPerPerson": null,
       "notes": []
     },
     {
@@ -354,8 +349,6 @@
       "arrivalTimezone": "Asia/Singapore",
       "status": "not_verified",
       "statusRo": "De verificat",
-      "estimatedUsdPerPerson": 125,
-      "estimatedUsdForTwo": 250,
       "notes": [
         "Aeroport de plecare confirmat: Don Mueang (DMK)",
         "Plecare de la hotel în jur de 03:00"
@@ -374,8 +367,6 @@
       "arrivalTimezone": "Asia/Bangkok",
       "status": "not_verified",
       "statusRo": "De verificat",
-      "estimatedUsdPerPerson": 100,
-      "estimatedUsdForTwo": 200,
       "notes": [
         "Formalități de reintrare în Thailanda la sosire",
         "Hotel → Changi în jur de 12:45–13:15"
@@ -394,7 +385,6 @@
       "arrivalTimezone": "Europe/Istanbul",
       "status": "not_verified",
       "statusRo": "De verificat",
-      "estimatedUsdPerPerson": null,
       "notes": [
         "Fiți la aeroport în jur de 06:00",
         "Reverifică orele pe bilet",
@@ -414,7 +404,6 @@
       "arrivalTimezone": "Europe/Bucharest",
       "status": "not_verified",
       "statusRo": "De verificat",
-      "estimatedUsdPerPerson": null,
       "notes": [
         "Ora de sosire 08:40 este din orarul FlightAware (decembrie 2026); verific-o pe bilet"
       ]
@@ -657,14 +646,13 @@
       "date": "2027-01-02",
       "route": "Aeroport BKK → Villa Mungkala",
       "mode": "ground",
-      "recommended": "Taxi / Grab direct (estimat 400–600 THB în total)",
+      "recommended": "Taxi / Grab direct",
       "options": [
         "Taxi",
         "Grab"
       ],
       "durationDoorToDoor": "aprox. 35–55 min cu mașina, plus ieșirea din aeroport",
-      "costEuroForTwo": [12, 20],
-      "status": "estimate",
+      "status": "planned",
       "statusRo": "Planificat"
     },
     {
@@ -677,8 +665,7 @@
         "Grab"
       ],
       "durationDoorToDoor": "30–50 min de la hotel, variabil",
-      "costEuroForTwo": [10, 18],
-      "status": "estimate",
+      "status": "planned",
       "statusRo": "Planificat"
     },
     {
@@ -691,8 +678,7 @@
         "Taxi"
       ],
       "durationDoorToDoor": "40–60 min MRT sau 20–35 min taxi",
-      "costEuroForTwo": [3, 5],
-      "status": "estimate for MRT",
+      "status": "planned",
       "statusRo": "Planificat"
     },
     {
@@ -705,8 +691,7 @@
         "Taxi"
       ],
       "durationDoorToDoor": "40–60 min MRT",
-      "costEuroForTwo": [3, 5],
-      "status": "estimate for MRT",
+      "status": "planned",
       "statusRo": "Planificat"
     },
     {
@@ -720,8 +705,7 @@
         "Transfer privat"
       ],
       "durationDoorToDoor": "35–50 min taxi; mai mult cu shuttle",
-      "costEuroForTwo": [15, 25],
-      "status": "estimate for taxi",
+      "status": "planned",
       "statusRo": "Planificat"
     },
     {
@@ -733,7 +717,6 @@
         "Operator de stabilit"
       ],
       "durationDoorToDoor": "aprox. 2,5–4 ore",
-      "costEuroForTwo": null,
       "status": "operator pending",
       "statusRo": "De rezervat"
     },
@@ -746,7 +729,6 @@
         "Operator de stabilit"
       ],
       "durationDoorToDoor": "aprox. 2,5–4 ore, în funcție de hotelul din Phuket și trafic",
-      "costEuroForTwo": null,
       "status": "operator pending",
       "statusRo": "De rezervat"
     },
@@ -760,94 +742,10 @@
         "Taxi"
       ],
       "durationDoorToDoor": "10–20 min din Nai Yang",
-      "costEuroForTwo": [5, 15],
-      "status": "estimate",
+      "status": "planned",
       "statusRo": "Planificat"
     }
   ],
-  "budget": {
-    "currency": "EUR",
-    "forTravelers": 2,
-    "excludes": [
-      "Zborurile Turkish Airlines din/spre România",
-      "Cumpărături mari",
-      "Asigurarea (nebugetată explicit)",
-      "Taxe pentru bagaje suplimentare"
-    ],
-    "targetTotalEuro": 3500,
-    "targetBreakdownEuro": {
-      "accommodation": 1500,
-      "foodAndDrinks": 600,
-      "activitiesAndEntertainment": 450,
-      "transportIncludingRegionalFlights": 780,
-      "miscellaneous": 170
-    },
-    "scenarioEstimatesEuro": {
-      "economy": 2570,
-      "comfortable": 4615
-    },
-    "accommodationByDestinationEuro": {
-      "bangkok": {
-        "nights": 4,
-        "perRoomNight": [55, 95],
-        "total": [220, 380]
-      },
-      "singapore": {
-        "nights": 3,
-        "perRoomNight": [100, 160],
-        "total": [300, 480]
-      },
-      "krabi": {
-        "nights": 4,
-        "perRoomNight": [65, 115],
-        "total": [260, 460]
-      },
-      "phuket": {
-        "nights": 3,
-        "perRoomNight": [65, 120],
-        "total": [195, 360]
-      }
-    },
-    "foodEuroForTwoByDestination": {
-      "bangkok": [60, 105],
-      "singapore": [105, 195],
-      "krabi": [100, 180],
-      "phuket": [90, 165]
-    },
-    "activitiesEuroForTwoByDestination": {
-      "bangkok": [50, 110],
-      "singapore": [80, 170],
-      "krabi": [80, 200],
-      "phuket": [30, 120]
-    },
-    "regionalFlightsQuotedUsdForTwo": {
-      "airAsia": 250,
-      "scoot": 200,
-      "total": 450
-    },
-    "mainTransferBudgetEuroForTwo": {
-      "low": 48,
-      "high": 88
-    },
-    "localTransportAndExcursionsBudgetEuroForTwo": {
-      "low": 150,
-      "high": 330
-    },
-    "defaultExchangeRates": {
-      "note": "Presupuneri editabile, nu cursuri reale. Actualizează înainte de calcule.",
-      "EURperUSD": 0.86,
-      "EURperTHB": 0.026,
-      "EURperSGD": 0.66
-    },
-    "notes": [
-      "Intervalele scenariilor sunt aproximative; categoriile pot avea rotunjiri diferite față de subintervalele pe destinații",
-      "Nu aduna cotațiile în USD direct cu cheltuielile în EUR fără o presupunere de curs",
-      "Evită dubla numărare a transportului local și a prețurilor de excursii",
-      "Ținta și scenariile au fost calculate pentru ruta anterioară, cu 16 nopți; nu au fost recalculate pentru Khao Sok și a 4-a noapte la Bangkok",
-      "Pentru Khao Sok (cazare, mâncare, activități, transferuri rutiere din 12 și 15 ianuarie) nu există încă estimări",
-      "Intervalele de cazare sunt estimări de planificare, nu sumele rezervărilor"
-    ]
-  },
   "luggage": {
     "travelers": 2,
     "planned": [
@@ -896,7 +794,7 @@
     "rulesToVerify": [
       "Thai AirAsia: bază 7 kg bagaj de mână combinat per pasager, geantă principală max 56 × 36 × 23 cm, obiect personal max 40 × 30 × 10 cm",
       "Scoot Economy: bază 10 kg bagaj de mână combinat per pasager, geantă principală max 54 × 38 × 23 cm, obiect personal max 40 × 30 × 10 cm",
-      "Orice depășire de dimensiune poate duce la taxă la poartă; nu presupune că micile depășiri sunt tolerate"
+      "Orice depășire de dimensiune poate duce la predarea bagajului la poartă; nu presupune că micile depășiri sunt tolerate"
     ]
   },
   "checklist": [
@@ -1010,12 +908,10 @@
   "assumptions": [
     "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore) și Khao Sok Green Mountain View. Hotelurile din Ao Nang și Phuket sunt de rezervat.",
     "Zborurile sunt detalii de itinerar; emiterea biletelor nu este verificată pentru niciun segment.",
-    "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți sau în buget.",
+    "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți.",
     "Orele TK167 și sosirea TK1043 se reverifică pe bilet.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
-    "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit, iar costurile lor nu sunt estimate.",
-    "Toate costurile sunt estimări de planificare; ținta de buget nu a fost recalculată după schimbarea rutei.",
-    "Cursurile de schimb din pagina Buget sunt presupuneri editabile.",
+    "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit.",
     "Dimensiunile genților Rab și Forclaz trebuie măsurate pe modelele fizice (lungimea Rab: 55 sau 65 cm?).",
     "Regulile de bagaje AirAsia și Scoot trebuie verificate pe site-urile oficiale înainte de zbor.",
     "Piața Lard Yai din 17 ianuarie depinde de program — verifică local.",
@@ -1040,7 +936,7 @@
       "url": "https://eservices.ica.gov.sg/sgarrivalcard/"
     }
   ],
-  "disclaimer": "Plan personal: doar elementele marcate „Rezervat” sunt confirmate. Prețurile, orele de transport și regulile de intrare se verifică la sursele oficiale înainte de cumpărare și călătorie.",
+  "disclaimer": "Plan personal: doar elementele marcate „Rezervat” sunt confirmate. Orele de transport și regulile de intrare se verifică la sursele oficiale înainte de cumpărare și călătorie.",
   "safety": {
     "scooter": "Scuterul este opțional, doar ziua și pe vreme bună; nu e mijloc de transfer. Verificați categoria corectă de permis pentru motocicletă, permisul internațional recunoscut în Thailanda, acoperirea asigurării (închiriere și călătorie), casca și starea drumului."
   }

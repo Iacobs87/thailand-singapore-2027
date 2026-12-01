@@ -8,7 +8,7 @@ type Role = "main" | "personal" | "hold" | "home";
 const ROLE_LABEL: Record<Role, string> = {
   main: "Bagaj de mână principal",
   personal: "Obiect personal",
-  hold: "Bagaj de cală (cu taxă)",
+  hold: "Bagaj de cală",
   home: "Nu îl iau",
 };
 
