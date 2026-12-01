@@ -1,5 +1,5 @@
 import raw from "@/data/trip-data.json";
-import type { Day, Destination, Intensity, Timezone, TripData } from "./trip-types";
+import type { Day, Destination, Flight, Intensity, Timezone, TripData } from "./trip-types";
 
 export const trip = raw as unknown as TripData;
 
@@ -36,6 +36,14 @@ export function flightDuration(
   if (!depLocal || !arrLocal) return null;
   const mins = Math.round((localToUtcMs(arrLocal, arrTz) - localToUtcMs(depLocal, depTz)) / 60_000);
   return `${Math.floor(mins / 60)}h${String(mins % 60).padStart(2, "0")}`;
+}
+
+/** External live trackers (status, delays, gate). */
+export function statusLinks(f: Flight) {
+  const links = [{ label: "Flightradar24", url: `https://www.flightradar24.com/data/flights/${f.flightNumber.toLowerCase()}` }];
+  if (f.flightAware) links.push({ label: "FlightAware", url: `https://www.flightaware.com/live/flight/${f.flightAware}` });
+  links.push({ label: "Google", url: `https://www.google.com/search?q=${encodeURIComponent(`${f.flightNumber} flight status`)}` });
+  return links;
 }
 
 export function timeOf(local: string | null): string {

@@ -313,16 +313,16 @@
       "route": "București OTP → Istanbul IST",
       "airline": "Turkish Airlines",
       "flightNumber": "TK1044",
+      "flightAware": "THY1044",
       "departureLocal": "2027-01-01T10:00",
       "departureTimezone": "Europe/Bucharest",
-      "arrivalLocal": null,
+      "arrivalLocal": "2027-01-01T12:30",
       "arrivalTimezone": "Europe/Istanbul",
       "status": "not_verified",
       "statusRo": "De verificat",
       "estimatedUsdPerPerson": null,
       "notes": [
-        "Ora de sosire la Istanbul este de stabilit",
-        "Continuă cu TK58 la 15:15"
+        "Continuă cu TK58 la 15:15; escală de 2h45 la Istanbul"
       ]
     },
     {
@@ -331,6 +331,7 @@
       "route": "Istanbul IST → Bangkok BKK",
       "airline": "Turkish Airlines",
       "flightNumber": "TK58",
+      "flightAware": "THY58",
       "departureLocal": "2027-01-01T15:15",
       "departureTimezone": "Europe/Istanbul",
       "arrivalLocal": "2027-01-02T04:30",
@@ -346,6 +347,7 @@
       "route": "Bangkok DMK → Singapore SIN",
       "airline": "Thai AirAsia",
       "flightNumber": "FD359",
+      "flightAware": "AIQ359",
       "departureLocal": "2027-01-05T07:00",
       "departureTimezone": "Asia/Bangkok",
       "arrivalLocal": "2027-01-05T10:30",
@@ -365,6 +367,7 @@
       "route": "Singapore SIN → Krabi KBV",
       "airline": "Scoot",
       "flightNumber": "TR548",
+      "flightAware": "TGW548",
       "departureLocal": "2027-01-08T16:50",
       "departureTimezone": "Asia/Singapore",
       "arrivalLocal": "2027-01-08T17:40",
@@ -384,6 +387,7 @@
       "route": "Phuket HKT → Istanbul IST",
       "airline": "Turkish Airlines",
       "flightNumber": "TK167",
+      "flightAware": "THY167",
       "departureLocal": "2027-01-18T08:55",
       "departureTimezone": "Asia/Bangkok",
       "arrivalLocal": "2027-01-18T15:50",
@@ -402,6 +406,7 @@
       "route": "Istanbul IST → București OTP",
       "airline": "Turkish Airlines",
       "flightNumber": "TK1045",
+      "flightAware": "THY1045",
       "departureLocal": "2027-01-18T19:55",
       "departureTimezone": "Europe/Istanbul",
       "arrivalLocal": "2027-01-18T20:15",
@@ -420,8 +425,8 @@
       "place": "În tranzit",
       "theme": "Plecare",
       "activities": [
-        "Plecare din București (OTP) la 10:00 cu TK1044",
-        "Escală la Istanbul (IST), apoi TK58 la 15:15 spre Bangkok"
+        "TK1044 OTP 10:00 → IST 12:30",
+        "Escală de 2h45 la Istanbul, apoi TK58 la 15:15 spre Bangkok"
       ],
       "intensity": "travel"
     },
@@ -985,7 +990,7 @@
   "assumptions": [
     "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore) și Khao Sok Green Mountain View. Hotelurile din Ao Nang și Phuket sunt de rezervat.",
     "Zborurile sunt detalii de itinerar; emiterea biletelor nu este verificată pentru niciun segment.",
-    "Ora de sosire a TK1044 la Istanbul lipsește; orele TK167 și TK1045 se reverifică pe bilet.",
+    "Orele TK167 și TK1045 se reverifică pe bilet.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
     "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit, iar costurile lor nu sunt estimate.",
     "Toate costurile sunt estimări de planificare; ținta de buget nu a fost recalculată după schimbarea rutei.",

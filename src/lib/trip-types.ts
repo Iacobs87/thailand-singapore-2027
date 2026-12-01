@@ -54,6 +54,8 @@ export interface Flight {
   route: string;
   airline: string;
   flightNumber: string;
+  /** ICAO designator for FlightAware, only when it resolves there. */
+  flightAware?: string;
   departureLocal: string | null;
   departureTimezone: Timezone;
   arrivalLocal: string | null;

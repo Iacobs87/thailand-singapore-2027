@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { dayNumber, formatDate, INTENSITY, todayIn, trip } from "@/lib/trip";
 import { movements } from "@/lib/timeline";
+import { StatusLinks } from "./StatusLinks";
 import { Card, StatusBadge } from "./ui";
 
 /** Countdown before the trip, "day X of 18" during it, plus today's plan and the next movement. */
@@ -81,6 +82,7 @@ export function TripStatus() {
               {next.kind === "flight" ? "✈️" : next.transfer.mode === "boat" ? "⛴️" : "🚕"} {next.title}
             </p>
             <p className="mt-1 text-sm text-stone-600">{next.when}</p>
+            {next.kind === "flight" && <StatusLinks flight={next.flight} />}
             <div className="mt-2 flex items-center gap-2">
               <StatusBadge status={next.status} />
               <Link href="/transport/" className="text-sm text-lagoon-700 underline underline-offset-2">

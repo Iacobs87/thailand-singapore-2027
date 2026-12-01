@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { StatusLinks } from "@/components/StatusLinks";
 import { ActivityBadge, Card, Note, PageTitle } from "@/components/ui";
 import { arrivalOf, dayNumber, destinationForDate, formatDate, INTENSITY, isOptional, timezoneForDay, trip, TZ_LABEL } from "@/lib/trip";
 import { movements } from "@/lib/timeline";
@@ -92,9 +93,12 @@ export default function Itinerar() {
                 {dayMoves.length > 0 && (
                   <div className="mt-3 space-y-1 rounded-xl bg-sky-50 p-2.5 text-sm text-sky-950">
                     {dayMoves.map((m) => (
-                      <p key={m.title}>
+                      <div key={m.title}>
+                      <p>
                         {m.kind === "flight" ? "✈️" : m.transfer.mode === "boat" ? "⛴️" : "🚕"} <strong>{m.title}</strong> — {m.when}
                       </p>
+                      {m.kind === "flight" && <StatusLinks flight={m.flight} />}
+                      </div>
                     ))}
                   </div>
                 )}

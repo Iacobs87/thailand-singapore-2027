@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { StatusLinks } from "@/components/StatusLinks";
 import { Card, ExtLink, Note, PageTitle, SectionTitle, StatusBadge } from "@/components/ui";
 import { flightDuration, formatDate, rangeEur, timeOf, trip, TZ_LABEL } from "@/lib/trip";
 
@@ -52,6 +53,7 @@ export default function Transport() {
                   {!dur && <dd className="text-xs text-stone-500">oră lipsă în date</dd>}
                 </div>
               </dl>
+              <StatusLinks flight={f} />
               {f.estimatedUsdForTwo != null && (
                 <p className="mt-2 text-sm">
                   Cotație estimată:{" "}
@@ -71,6 +73,13 @@ export default function Transport() {
             </Card>
           );
         })}
+      </div>
+
+      <div className="mt-3">
+        <Note>
+          <strong>Status live</strong> (întârzieri, poartă, terminal): linkurile deschid Flightradar24, FlightAware sau Google. Datele
+          zborului vostru apar acolo de obicei cu câteva zile înainte; site-ul nu le preia automat.
+        </Note>
       </div>
 
       <SectionTitle>Transferuri terestre</SectionTitle>
