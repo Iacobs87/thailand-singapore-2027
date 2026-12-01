@@ -1,6 +1,6 @@
 // Offline support: pages are network-first (fresh when online, cached copy when offline),
 // hashed build assets are cache-first. Map tiles from other origins are not cached.
-const CACHE = "trip2027-v1";
+const CACHE = "trip2027-v2";
 const ROUTES = ["", "itinerar/", "transport/", "buget/", "destinatii/", "bagaje/", "checklist/", "harta/", "de-verificat/", "print/"];
 
 self.addEventListener("install", (event) => {

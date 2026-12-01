@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Card, ExtLink, Note, PageTitle, SectionTitle, StatusBadge } from "@/components/ui";
+import { ActivityBadge, Card, ExtLink, Note, PageTitle, SectionTitle, StatusBadge } from "@/components/ui";
 import { formatDate, trip } from "@/lib/trip";
 
 export const metadata: Metadata = { title: "De verificat" };
 
 export default function DeVerificat() {
   const unconfirmed = [
-    ...trip.flights.filter((f) => f.statusRo !== "Rezervat").map((f) => ({ date: f.date, label: `${f.airline}: ${f.route}`, status: f.statusRo })),
-    ...trip.transfers.filter((t) => t.statusRo === "De verificat").map((t) => ({ date: t.date, label: t.route, status: t.statusRo })),
+    ...trip.flights.filter((f) => f.statusRo !== "Rezervat").map((f) => ({ date: f.date, label: `${f.airline} ${f.flightNumber}: ${f.route}`, status: f.statusRo })),
+    ...trip.transfers.filter((t) => t.statusRo === "De rezervat" || t.statusRo === "De verificat").map((t) => ({ date: t.date, label: t.route, status: t.statusRo })),
     ...trip.destinations.filter((d) => d.hotelStatus !== "Rezervat").map((d) => ({ date: d.checkIn, label: `Hotel ${d.name}`, status: d.hotelStatus })),
   ].sort((a, b) => a.date.localeCompare(b.date));
 
@@ -16,6 +16,39 @@ export default function DeVerificat() {
       <PageTitle title="Presupuneri / De verificat" subtitle="Tot ce nu e confirmat. Când rezervați ceva, schimbați statusul în src/data/trip-data.json." />
 
       <Note tone="warn">{trip.disclaimer}</Note>
+
+      <SectionTitle>Cazare confirmată</SectionTitle>
+      <Card>
+        <ul className="divide-y divide-stone-100">
+          {trip.destinations
+            .filter((d) => d.hotel)
+            .map((d) => (
+              <li key={d.id} className="flex items-center justify-between gap-2 py-2 text-sm">
+                <span>
+                  {d.hotel?.name} — {d.name}, {d.nights} nopți
+                </span>
+                <StatusBadge status={d.hotelStatus} />
+              </li>
+            ))}
+        </ul>
+      </Card>
+
+      <SectionTitle>Activități alese, nerezervate</SectionTitle>
+      <Card>
+        <ul className="divide-y divide-stone-100">
+          {trip.days
+            .filter((d) => d.activityStatus)
+            .map((d) => (
+              <li key={d.date} className="flex flex-wrap items-center justify-between gap-2 py-2 text-sm">
+                <span>
+                  <span className="text-stone-500">{formatDate(d.date, true)} · </span>
+                  {d.theme}
+                </span>
+                {d.activityStatus && <ActivityBadge status={d.activityStatus} />}
+              </li>
+            ))}
+        </ul>
+      </Card>
 
       <SectionTitle>Presupuneri</SectionTitle>
       <Card>

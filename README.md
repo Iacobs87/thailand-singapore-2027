@@ -7,6 +7,8 @@ Romanian UI, static site (no backend), works on a phone and keeps visited pages 
 
 Everything comes from **`src/data/trip-data.json`**. Types are in `src/lib/trip-types.ts`.
 
+- `hotel` on a destination holds public details only (name, address, public link). Never add booking numbers, PINs, names, receipts or amounts paid.
+- `activityStatus` on a day marks activities that are chosen but not booked.
 - Bought a ticket or booked a hotel? Change `statusRo` (flights, transfers) or `hotelStatus` (destinations) to `"Rezervat"`.
 - Times are destination-local strings (`"2027-01-05T07:00"`) plus a timezone; flight durations are computed with the timezone offset.
 - Push to `main` and the site redeploys in ~1 minute.
@@ -47,4 +49,4 @@ src/app/<page>/           one folder per page (itinerar, transport, buget, desti
 public/sw.js              offline cache
 ```
 
-Map: Leaflet + OpenStreetMap tiles (no API key). Pins are approximate areas, not hotels.
+Map: Leaflet + OpenStreetMap tiles (no API key). Booked hotels use their public address; other pins are approximate.

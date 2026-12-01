@@ -1,11 +1,12 @@
-import type { StatusRo } from "@/lib/trip-types";
+import type { ActivityStatus, StatusRo } from "@/lib/trip-types";
 
 const STATUS_CLS: Record<StatusRo, string> = {
   Planificat: "bg-sky-50 text-sky-800 ring-sky-200",
   Rezervat: "bg-emerald-50 text-emerald-800 ring-emerald-200",
+  "De rezervat": "bg-rose-50 text-rose-800 ring-rose-200",
   "De verificat": "bg-amber-50 text-amber-900 ring-amber-300",
 };
-const STATUS_ICON: Record<StatusRo, string> = { Planificat: "○", Rezervat: "✓", "De verificat": "!" };
+const STATUS_ICON: Record<StatusRo, string> = { Planificat: "○", Rezervat: "✓", "De rezervat": "+", "De verificat": "!" };
 
 export function StatusBadge({ status }: { status: StatusRo }) {
   return (
@@ -14,6 +15,15 @@ export function StatusBadge({ status }: { status: StatusRo }) {
     >
       <span aria-hidden>{STATUS_ICON[status]}</span>
       {status}
+    </span>
+  );
+}
+
+/** Activities are never shown as booked; this is separate from lodging/ticket status. */
+export function ActivityBadge({ status }: { status: ActivityStatus }) {
+  return (
+    <span className="inline-flex items-center rounded-full bg-violet-50 px-2 py-0.5 text-xs font-medium text-violet-900 ring-1 ring-inset ring-violet-200">
+      Activități: {status.toLowerCase()}
     </span>
   );
 }

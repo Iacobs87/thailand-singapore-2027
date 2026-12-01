@@ -172,10 +172,12 @@ export function BudgetPlanner() {
                 <tr key={d.id} className="border-t border-stone-100 align-top">
                   <td className="py-2 pr-2 font-medium">{d.name}</td>
                   <td className="py-2 pr-2">
-                    {rangeEur(acc.total)}
-                    <span className="block text-xs text-stone-500">
-                      {acc.nights} nopți × {rangeEur(acc.perRoomNight)}/cameră
-                    </span>
+                    {rangeEur(acc?.total)}
+                    {acc && (
+                      <span className="block text-xs text-stone-500">
+                        {acc.nights} nopți × {rangeEur(acc.perRoomNight)}/cameră
+                      </span>
+                    )}
                   </td>
                   <td className="py-2 pr-2">{rangeEur(b.foodEuroForTwoByDestination[d.id])}</td>
                   <td className="py-2">{rangeEur(b.activitiesEuroForTwoByDestination[d.id])}</td>
@@ -185,7 +187,7 @@ export function BudgetPlanner() {
           </tbody>
         </table>
         <p className="mt-2 text-xs text-stone-500">
-          Transferuri principale: {rangeEur([b.mainTransferBudgetEuroForTwo.low, b.mainTransferBudgetEuroForTwo.high])} · Transport local
+          Transferuri principale (fără cele din 12 și 15 ian., neestimate): {rangeEur([b.mainTransferBudgetEuroForTwo.low, b.mainTransferBudgetEuroForTwo.high])} · Transport local
           și excursii: {rangeEur([b.localTransportAndExcursionsBudgetEuroForTwo.low, b.localTransportAndExcursionsBudgetEuroForTwo.high])}
         </p>
       </Card>

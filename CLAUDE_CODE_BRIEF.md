@@ -2,6 +2,8 @@
 
 Build a beautiful, responsive, **private** personal travel dashboard using the structured data in `trip-data.json` as the single source of truth. Language: **Romanian**. Currency presentation: EUR primary for budget; show USD where quoted for flights, THB/SGD for local payments. Dates/times are local to the destination.
 
+> **Superseded (v2):** the route, flights, nights and stays below are the original plan. The current itinerary is `src/data/trip-data.json`.
+
 ## Goal and design
 A polished travel companion for two travelers, January 1–18, 2027: timeline, day-by-day activities, transfers, booking checklist, budget, accommodation suggestions, luggage constraints. Tropical but restrained visual design, easy to use on a mobile phone during the trip, fast offline-capable where practical. Use polished maps, simple destination photography with properly attributed licensed/remote images or tasteful CSS placeholders; do not fabricate booking details or prices.
 

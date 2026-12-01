@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { Card, Note, PageTitle } from "@/components/ui";
-import { dayNumber, destinationForDate, formatDate, INTENSITY, isOptional, timezoneForDay, trip, TZ_LABEL } from "@/lib/trip";
+import { ActivityBadge, Card, Note, PageTitle } from "@/components/ui";
+import { arrivalOf, dayNumber, destinationForDate, formatDate, INTENSITY, isOptional, timezoneForDay, trip, TZ_LABEL } from "@/lib/trip";
 import { movements } from "@/lib/timeline";
 import type { Intensity } from "@/lib/trip-types";
 
@@ -41,7 +41,7 @@ export default function Itinerar() {
       <ol className="space-y-3">
         {trip.days.map((day) => {
           const dest = destinationForDate(day.date);
-          const firstDayHere = dest?.checkIn === day.date;
+          const firstDayHere = dest !== undefined && arrivalOf(dest) === day.date;
           const tz = timezoneForDay(day);
           const dayMoves = moves.filter((m) => m.date === day.date);
           return (
@@ -61,6 +61,12 @@ export default function Itinerar() {
                   </span>
                 </div>
 
+                {day.activityStatus && (
+                  <p className="mt-2">
+                    <ActivityBadge status={day.activityStatus} />
+                  </p>
+                )}
+
                 <ul className="mt-3 space-y-1.5">
                   {day.activities.map((a) => (
                     <li key={a} className="flex gap-2 text-sm">
@@ -78,8 +84,8 @@ export default function Itinerar() {
                 </ul>
 
                 <div className="mt-3 flex flex-wrap gap-2 text-xs text-stone-600">
-                  {day.walkingHours && <span className="rounded-full bg-sand-100 px-2 py-0.5">🥾 Mers pe jos: {day.walkingHours} h</span>}
-                  {day.cyclingHours && <span className="rounded-full bg-sand-100 px-2 py-0.5">🚲 Bicicletă: {day.cyclingHours} h</span>}
+                  {day.walkingHours && <span className="rounded-full bg-sand-100 px-2 py-0.5">🥾 Mers pe jos (ore): {day.walkingHours}</span>}
+                  {day.cyclingHours && <span className="rounded-full bg-sand-100 px-2 py-0.5">🚲 Bicicletă (ore): {day.cyclingHours}</span>}
                   <span className="rounded-full bg-sand-100 px-2 py-0.5">🕒 {TZ_LABEL[tz]}</span>
                 </div>
 
@@ -90,6 +96,12 @@ export default function Itinerar() {
                         {m.kind === "flight" ? "✈️" : m.transfer.mode === "boat" ? "⛴️" : "🚕"} <strong>{m.title}</strong> — {m.when}
                       </p>
                     ))}
+                  </div>
+                )}
+
+                {day.scooter && (
+                  <div className="mt-3">
+                    <Note tone="warn">🛵 {trip.safety.scooter}</Note>
                   </div>
                 )}
 

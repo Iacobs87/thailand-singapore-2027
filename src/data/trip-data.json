@@ -1,134 +1,1021 @@
 {
-  "schemaVersion": "1.1",
+  "schemaVersion": "2.0",
   "title": "Thailanda & Singapore — Ianuarie 2027",
   "language": "ro",
   "travelers": 2,
-  "dates": {"departureFromRomania": "2027-01-01", "firstDestinationArrival": "2027-01-02", "returnFlightDate": "2027-01-18", "nights": 16},
-  "preferences": ["minimum 2 nopți în fiecare destinație", "fără zboruri interne în Thailanda", "urban + rural + plaje + hiking ușor 2–4 ore", "ritm echilibrat, cu relaxare", "transferuri cât mai simple"],
+  "dates": {
+    "departureFromRomania": "2027-01-01",
+    "firstDestinationArrival": "2027-01-02",
+    "returnFlightDate": "2027-01-18",
+    "nights": 17
+  },
+  "preferences": [
+    "minimum 2 nopți în fiecare destinație",
+    "fără zboruri interne în Thailanda",
+    "urban + rural + plaje + hiking ușor 2–4 ore",
+    "ritm echilibrat, cu relaxare",
+    "transferuri cât mai simple"
+  ],
   "destinations": [
-    {"id":"bangkok", "name":"Bangkok", "country":"Thailanda", "timezone":"Asia/Bangkok", "checkIn":"2027-01-02", "checkOut":"2027-01-05", "nights":3, "hotelStatus":"Planificat", "coordinates":[13.7286, 100.5341], "suggestedAreas":["Silom", "Chinatown", "lângă BTS/MRT"], "highlights":["Grand Palace + Wat Phra Kaew", "Wat Pho", "Wat Arun", "Chinatown / Yaowarat", "Talad Noi", "Canalele Thonburi"], "logistics":["Grab și taxi pentru transferuri", "BTS/MRT pentru deplasări în oraș", "Bărci pe râul Chao Phraya pentru zona templelor"], "notes":["Aterizare la 04:30; rezervă noaptea precedentă sau confirmă check-in foarte devreme", "Pe 5 ianuarie transfer foarte devreme la aeroport"]},
-    {"id":"singapore", "name":"Singapore", "country":"Singapore", "timezone":"Asia/Singapore", "checkIn":"2027-01-05", "checkOut":"2027-01-08", "nights":3, "hotelStatus":"Planificat", "coordinates":[1.3008, 103.8553], "suggestedAreas":["Bugis", "Chinatown", "lângă MRT"], "highlights":["Marina Bay + Merlion", "Gardens by the Bay", "Chinatown + Maxwell Food Centre", "Little India", "Kampong Glam", "Southern Ridges + Henderson Waves"], "logistics":["MRT pentru aeroport și oraș", "Plata contactless în transportul public; verifică înainte"], "notes":["Ianuarie poate fi ploios; păstrează alternative indoor"]},
-    {"id":"krabi", "name":"Ao Nang / Krabi", "country":"Thailanda", "timezone":"Asia/Bangkok", "checkIn":"2027-01-08", "checkOut":"2027-01-12", "nights":4, "hotelStatus":"Planificat", "coordinates":[8.0326, 98.8250], "suggestedAreas":["Ao Nang aproape de plajă și restaurante"], "highlights":["Railay și Phra Nang", "Tha Pom Khlong Song Nam", "Emerald Pool", "Krabi Town"], "logistics":["Long-tail boats din Ao Nang spre Railay", "Taxi sau excursie organizată pentru Emerald Pool"], "notes":["Sosire probabil spre seară; nu programa excursie pe 8 ianuarie"]},
-    {"id":"yaonoi", "name":"Ko Yao Noi (Koh Yao Noi)", "country":"Thailanda", "timezone":"Asia/Bangkok", "checkIn":"2027-01-12", "checkOut":"2027-01-15", "nights":3, "hotelStatus":"Planificat", "coordinates":[8.1080, 98.6280], "suggestedAreas":["Pasai Beach", "coasta estică"], "highlights":["Sate și plantații cu bicicleta", "Plaje liniștite", "Restaurante locale"], "logistics":["Sosire/plecare prin Manoh Pier", "Scuter, bicicletă sau taxi de insulă; cere hotelului transfer"], "notes":["Insulă rurală; opțiuni de transport limitate", "Mareele pot afecta înotul"]},
-    {"id":"phuket", "name":"Phuket", "country":"Thailanda", "timezone":"Asia/Bangkok", "checkIn":"2027-01-15", "checkOut":"2027-01-18", "nights":3, "hotelStatus":"Planificat", "coordinates":[8.0920, 98.2990], "suggestedAreas":["Nai Yang, aproape de aeroport", "Bang Tao, dacă se preferă zona de resort"], "highlights":["Khao Phra Thaeo Wildlife Sanctuary", "Bang Pae / Ton Sai Waterfall", "Phuket Old Town", "Lard Yai Sunday Market"], "logistics":["Sosire cu barca la Bang Rong Pier, apoi taxi", "Nai Yang e la 10–20 min de aeroport"], "notes":["Pe 18 ianuarie zbor la 09:00; țintă sosire aeroport 06:00", "17 ianuarie este duminică: posibilă piață Lard Yai în Old Town"]}
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "country": "Thailanda",
+      "timezone": "Asia/Bangkok",
+      "checkIn": "2027-01-01",
+      "checkOut": "2027-01-05",
+      "nights": 4,
+      "hotelStatus": "Rezervat",
+      "coordinates": [13.7554376, 100.4999896],
+      "suggestedAreas": [],
+      "highlights": [
+        "Grand Palace + Wat Phra Kaew",
+        "Wat Pho",
+        "Wat Arun",
+        "Wat Saket (opțional)",
+        "Chinatown / Yaowarat",
+        "Talad Noi",
+        "Canalele Thonburi"
+      ],
+      "logistics": [
+        "Grab și taxi pentru transferuri",
+        "BTS/MRT pentru deplasări în oraș",
+        "Bărci pe râul Chao Phraya pentru zona templelor"
+      ],
+      "notes": [
+        "Confirmă direct cu hotelul sosirea pe 2 ianuarie în jur de 06:30–07:00",
+        "Pe 5 ianuarie plecare spre DMK în jur de 03:00"
+      ],
+      "arrivalDate": "2027-01-02",
+      "hotel": {
+        "name": "Villa Mungkala",
+        "address": "25 Trok Sin, Dinso Road, Bawoniwes, Phra Nakhon, Bangkok 10200, Thailand",
+        "url": "https://www.booking.com/hotel/th/villa-mungkala.html",
+        "details": [
+          "Cameră dublă standard, pat queen",
+          "Noaptea de 1 ianuarie este inclusă, pentru sosirea foarte devreme pe 2 ianuarie",
+          "Plata la proprietate",
+          "Anulare gratuită până pe 24 decembrie 2026 (ora locală)"
+        ]
+      }
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "country": "Singapore",
+      "timezone": "Asia/Singapore",
+      "checkIn": "2027-01-05",
+      "checkOut": "2027-01-08",
+      "nights": 3,
+      "hotelStatus": "Rezervat",
+      "coordinates": [1.2972136, 103.8564618],
+      "suggestedAreas": [],
+      "highlights": [
+        "Marina Bay + Merlion",
+        "Gardens by the Bay",
+        "Chinatown + Maxwell Food Centre",
+        "Little India",
+        "Kampong Glam",
+        "Southern Ridges + Henderson Waves"
+      ],
+      "logistics": [
+        "MRT prin Tanah Merah sau taxi de la Changi spre Bugis",
+        "Plata contactless în transportul public; verifică înainte"
+      ],
+      "notes": [
+        "Ianuarie poate fi ploios; păstrează alternative indoor"
+      ],
+      "hotel": {
+        "name": "Park View Hotel",
+        "address": "81 Beach Road, Singapore 189692, Singapore",
+        "url": "https://www.booking.com/hotel/sg/park-view.html",
+        "checkInTime": "de la 15:00",
+        "checkOutTime": "până la 12:00",
+        "details": [
+          "Cameră standard double/twin, fără fereastră",
+          "Mic dejun inclus",
+          "Nerambursabil",
+          "Garanție rambursabilă de 200 SGD la sosire"
+        ]
+      }
+    },
+    {
+      "id": "krabi",
+      "name": "Ao Nang / Krabi",
+      "country": "Thailanda",
+      "timezone": "Asia/Bangkok",
+      "checkIn": "2027-01-08",
+      "checkOut": "2027-01-12",
+      "nights": 4,
+      "hotelStatus": "De rezervat",
+      "coordinates": [8.0326, 98.825],
+      "suggestedAreas": [
+        "Ao Nang aproape de plajă și restaurante"
+      ],
+      "highlights": [
+        "Railay și Phra Nang",
+        "Dragon Crest / Khao Ngon Nak",
+        "Plaja Tubkaek",
+        "Hong Islands"
+      ],
+      "logistics": [
+        "Long-tail boat din Ao Nang spre Railay",
+        "Transfer rutier spre Khao Sok pe 12 ianuarie; operator de stabilit"
+      ],
+      "notes": [
+        "Sosire probabil spre seară; nu programa excursie pe 8 ianuarie"
+      ]
+    },
+    {
+      "id": "khaosok",
+      "name": "Khao Sok",
+      "country": "Thailanda",
+      "timezone": "Asia/Bangkok",
+      "checkIn": "2027-01-12",
+      "checkOut": "2027-01-15",
+      "nights": 3,
+      "hotelStatus": "Rezervat",
+      "coordinates": [8.904533333333333, 98.53705],
+      "hotel": {
+        "name": "Khao Sok Green Mountain View",
+        "address": "219 Moo 6 Soi Na Tai, Tambon Khlong Sok, Amphoe Phanom, Surat Thani 84250, Thailand",
+        "checkInTime": "14:00–22:00",
+        "checkOutTime": "07:00–12:00",
+        "details": [
+          "Cottage pe uscat; toate cele trei nopți aici",
+          "Mesele nu sunt incluse (nici micul dejun)"
+        ]
+      },
+      "suggestedAreas": [],
+      "highlights": [
+        "Trekking ghidat în junglă",
+        "Plutire cu pluta de bambus pe râul Sok",
+        "Cheow Lan Lake, excursie de o zi",
+        "Khao Sam Kler",
+        "Satul Khlong Sok"
+      ],
+      "logistics": [
+        "Transfer rutier din Ao Nang, aprox. 2,5–4 ore; operator de stabilit",
+        "Excursia pe lac include de regulă drumul până la Ratchaprapha Pier; confirmă la operator",
+        "Transfer rutier spre Phuket pe 15 ianuarie, aprox. 2,5–4 ore"
+      ],
+      "notes": [
+        "Activitățile sunt alese, dar nu sunt rezervate",
+        "Excursia pe Cheow Lan Lake din 14 ianuarie este de o zi, cu întoarcere la același hotel"
+      ]
+    },
+    {
+      "id": "phuket",
+      "name": "Phuket",
+      "country": "Thailanda",
+      "timezone": "Asia/Bangkok",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-18",
+      "nights": 3,
+      "hotelStatus": "De rezervat",
+      "coordinates": [8.092, 98.299],
+      "suggestedAreas": [
+        "Nai Yang, aproape de aeroport",
+        "Bang Tao, dacă se preferă zona de resort"
+      ],
+      "highlights": [
+        "Khao Phra Thaeo Wildlife Sanctuary",
+        "Bang Pae / Ton Sai Waterfall",
+        "Phuket Old Town",
+        "Lard Yai Sunday Market"
+      ],
+      "logistics": [
+        "Sosire pe cale rutieră din Khao Sok",
+        "Nai Yang e la 10–20 min de aeroport"
+      ],
+      "notes": [
+        "Pe 18 ianuarie zbor la 08:55; țintă sosire aeroport 06:00",
+        "17 ianuarie este duminică: posibilă piață Lard Yai în Old Town"
+      ]
+    }
   ],
   "mapPoints": [
-    {"id":"bkk", "label":"Aeroport Suvarnabhumi (BKK)", "coordinates":[13.6900, 100.7501], "kind":"airport"},
-    {"id":"dmk", "label":"Aeroport Don Mueang (DMK) — de verificat pe bilet", "coordinates":[13.9126, 100.6067], "kind":"airport"},
-    {"id":"sin", "label":"Aeroport Changi (SIN)", "coordinates":[1.3644, 103.9915], "kind":"airport"},
-    {"id":"kbv", "label":"Aeroport Krabi (KBV)", "coordinates":[8.0992, 98.9862], "kind":"airport"},
-    {"id":"nopparat", "label":"Nopparat Thara Pier", "coordinates":[8.0476, 98.8085], "kind":"pier"},
-    {"id":"manoh", "label":"Manoh Pier, Ko Yao Noi", "coordinates":[8.1290, 98.5990], "kind":"pier"},
-    {"id":"bangrong", "label":"Bang Rong Pier, Phuket", "coordinates":[8.0452, 98.4171], "kind":"pier"},
-    {"id":"hkt", "label":"Aeroport Phuket (HKT)", "coordinates":[8.1132, 98.3169], "kind":"airport"}
+    {
+      "id": "bkk",
+      "label": "Aeroport Suvarnabhumi (BKK)",
+      "coordinates": [13.69, 100.7501],
+      "kind": "airport"
+    },
+    {
+      "id": "dmk",
+      "label": "Aeroport Don Mueang (DMK)",
+      "coordinates": [13.9126, 100.6067],
+      "kind": "airport"
+    },
+    {
+      "id": "sin",
+      "label": "Aeroport Changi (SIN)",
+      "coordinates": [1.3644, 103.9915],
+      "kind": "airport"
+    },
+    {
+      "id": "kbv",
+      "label": "Aeroport Krabi (KBV)",
+      "coordinates": [8.0992, 98.9862],
+      "kind": "airport"
+    },
+    {
+      "id": "hkt",
+      "label": "Aeroport Phuket (HKT)",
+      "coordinates": [8.1132, 98.3169],
+      "kind": "airport"
+    },
+    {
+      "id": "cheowlan",
+      "label": "Cheow Lan Lake / Ratchaprapha — excursie de o zi, 14 ian. (aprox.)",
+      "coordinates": [8.97666667, 98.80444444],
+      "kind": "excursion"
+    }
   ],
   "route": [
-    {"from":"bkk", "to":"bangkok", "mode":"ground", "date":"2027-01-02"},
-    {"from":"bangkok", "to":"dmk", "mode":"ground", "date":"2027-01-05"},
-    {"from":"dmk", "to":"sin", "mode":"flight", "date":"2027-01-05"},
-    {"from":"sin", "to":"singapore", "mode":"ground", "date":"2027-01-05"},
-    {"from":"singapore", "to":"sin", "mode":"ground", "date":"2027-01-08"},
-    {"from":"sin", "to":"kbv", "mode":"flight", "date":"2027-01-08"},
-    {"from":"kbv", "to":"krabi", "mode":"ground", "date":"2027-01-08"},
-    {"from":"krabi", "to":"nopparat", "mode":"ground", "date":"2027-01-12"},
-    {"from":"nopparat", "to":"manoh", "mode":"boat", "date":"2027-01-12"},
-    {"from":"manoh", "to":"yaonoi", "mode":"ground", "date":"2027-01-12"},
-    {"from":"yaonoi", "to":"manoh", "mode":"ground", "date":"2027-01-15"},
-    {"from":"manoh", "to":"bangrong", "mode":"boat", "date":"2027-01-15"},
-    {"from":"bangrong", "to":"phuket", "mode":"ground", "date":"2027-01-15"},
-    {"from":"phuket", "to":"hkt", "mode":"ground", "date":"2027-01-18"}
+    {
+      "from": "bkk",
+      "to": "bangkok",
+      "mode": "ground",
+      "date": "2027-01-02"
+    },
+    {
+      "from": "bangkok",
+      "to": "dmk",
+      "mode": "ground",
+      "date": "2027-01-05"
+    },
+    {
+      "from": "dmk",
+      "to": "sin",
+      "mode": "flight",
+      "date": "2027-01-05"
+    },
+    {
+      "from": "sin",
+      "to": "singapore",
+      "mode": "ground",
+      "date": "2027-01-05"
+    },
+    {
+      "from": "singapore",
+      "to": "sin",
+      "mode": "ground",
+      "date": "2027-01-08"
+    },
+    {
+      "from": "sin",
+      "to": "kbv",
+      "mode": "flight",
+      "date": "2027-01-08"
+    },
+    {
+      "from": "kbv",
+      "to": "krabi",
+      "mode": "ground",
+      "date": "2027-01-08"
+    },
+    {
+      "from": "krabi",
+      "to": "khaosok",
+      "mode": "ground",
+      "date": "2027-01-12"
+    },
+    {
+      "from": "khaosok",
+      "to": "cheowlan",
+      "mode": "excursion",
+      "date": "2027-01-14"
+    },
+    {
+      "from": "cheowlan",
+      "to": "khaosok",
+      "mode": "excursion",
+      "date": "2027-01-14"
+    },
+    {
+      "from": "khaosok",
+      "to": "phuket",
+      "mode": "ground",
+      "date": "2027-01-15"
+    },
+    {
+      "from": "phuket",
+      "to": "hkt",
+      "mode": "ground",
+      "date": "2027-01-18"
+    }
   ],
   "flights": [
-    {"id":"f1", "date":"2027-01-01", "route":"București OTP → Bangkok BKK", "airline":"Turkish Airlines", "departureLocal":null, "departureTimezone":"Europe/Bucharest", "arrivalLocal":"2027-01-02T04:30", "arrivalTimezone":"Asia/Bangkok", "status":"details supplied; booking not independently verified", "statusRo":"De verificat", "estimatedUsdPerPerson":null, "notes":["Ora de plecare din București nu este în date; completează din bilet"]},
-    {"id":"f2", "date":"2027-01-05", "route":"Bangkok → Singapore SIN", "airline":"Thai AirAsia", "departureLocal":"2027-01-05T07:00", "departureTimezone":"Asia/Bangkok", "arrivalLocal":"2027-01-05T10:30", "arrivalTimezone":"Asia/Singapore", "estimatedUsdPerPerson":125, "estimatedUsdForTwo":250, "status":"planned, not yet confirmed purchased", "statusRo":"Planificat", "notes":["Aeroportul de plecare probabil DMK; verifică pe bilet", "Plecare spre aeroport în jur de 03:00–03:30, în funcție de hotel"]},
-    {"id":"f3", "date":"2027-01-08", "route":"Singapore SIN → Krabi KBV", "airline":"Scoot", "departureLocal":"2027-01-08T16:50", "departureTimezone":"Asia/Singapore", "arrivalLocal":"2027-01-08T17:40", "arrivalTimezone":"Asia/Bangkok", "estimatedUsdPerPerson":100, "estimatedUsdForTwo":200, "status":"planned, not yet confirmed purchased", "statusRo":"Planificat", "notes":["Hotel → Changi în jur de 12:45–13:15, în funcție de hotel", "Sosire la hotelul din Ao Nang aproximativ 19:00–20:00"]},
-    {"id":"f4", "date":"2027-01-18", "route":"Phuket HKT → București OTP", "airline":"Turkish Airlines", "departureLocal":"2027-01-18T09:00", "departureTimezone":"Asia/Bangkok", "arrivalLocal":null, "arrivalTimezone":"Europe/Bucharest", "status":"details supplied; booking not independently verified", "statusRo":"De verificat", "estimatedUsdPerPerson":null, "notes":["Fii la aeroport în jur de 06:00", "Ora de sosire în București nu este în date"]}
+    {
+      "id": "tk1044",
+      "date": "2027-01-01",
+      "route": "București OTP → Istanbul IST",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK1044",
+      "departureLocal": "2027-01-01T10:00",
+      "departureTimezone": "Europe/Bucharest",
+      "arrivalLocal": null,
+      "arrivalTimezone": "Europe/Istanbul",
+      "status": "not_verified",
+      "statusRo": "De verificat",
+      "estimatedUsdPerPerson": null,
+      "notes": [
+        "Ora de sosire la Istanbul este de stabilit",
+        "Continuă cu TK58 la 15:15"
+      ]
+    },
+    {
+      "id": "tk58",
+      "date": "2027-01-01",
+      "route": "Istanbul IST → Bangkok BKK",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK58",
+      "departureLocal": "2027-01-01T15:15",
+      "departureTimezone": "Europe/Istanbul",
+      "arrivalLocal": "2027-01-02T04:30",
+      "arrivalTimezone": "Asia/Bangkok",
+      "status": "not_verified",
+      "statusRo": "De verificat",
+      "estimatedUsdPerPerson": null,
+      "notes": []
+    },
+    {
+      "id": "fd359",
+      "date": "2027-01-05",
+      "route": "Bangkok DMK → Singapore SIN",
+      "airline": "Thai AirAsia",
+      "flightNumber": "FD359",
+      "departureLocal": "2027-01-05T07:00",
+      "departureTimezone": "Asia/Bangkok",
+      "arrivalLocal": "2027-01-05T10:30",
+      "arrivalTimezone": "Asia/Singapore",
+      "status": "not_verified",
+      "statusRo": "De verificat",
+      "estimatedUsdPerPerson": 125,
+      "estimatedUsdForTwo": 250,
+      "notes": [
+        "Aeroport de plecare confirmat: Don Mueang (DMK)",
+        "Plecare de la hotel în jur de 03:00"
+      ]
+    },
+    {
+      "id": "tr548",
+      "date": "2027-01-08",
+      "route": "Singapore SIN → Krabi KBV",
+      "airline": "Scoot",
+      "flightNumber": "TR548",
+      "departureLocal": "2027-01-08T16:50",
+      "departureTimezone": "Asia/Singapore",
+      "arrivalLocal": "2027-01-08T17:40",
+      "arrivalTimezone": "Asia/Bangkok",
+      "status": "not_verified",
+      "statusRo": "De verificat",
+      "estimatedUsdPerPerson": 100,
+      "estimatedUsdForTwo": 200,
+      "notes": [
+        "Formalități de reintrare în Thailanda la sosire",
+        "Hotel → Changi în jur de 12:45–13:15"
+      ]
+    },
+    {
+      "id": "tk167",
+      "date": "2027-01-18",
+      "route": "Phuket HKT → Istanbul IST",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK167",
+      "departureLocal": "2027-01-18T08:55",
+      "departureTimezone": "Asia/Bangkok",
+      "arrivalLocal": "2027-01-18T15:50",
+      "arrivalTimezone": "Europe/Istanbul",
+      "status": "not_verified",
+      "statusRo": "De verificat",
+      "estimatedUsdPerPerson": null,
+      "notes": [
+        "Fiți la aeroport în jur de 06:00",
+        "Reverifică orele pe bilet"
+      ]
+    },
+    {
+      "id": "tk1045",
+      "date": "2027-01-18",
+      "route": "Istanbul IST → București OTP",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK1045",
+      "departureLocal": "2027-01-18T19:55",
+      "departureTimezone": "Europe/Istanbul",
+      "arrivalLocal": "2027-01-18T20:15",
+      "arrivalTimezone": "Europe/Bucharest",
+      "status": "not_verified",
+      "statusRo": "De verificat",
+      "estimatedUsdPerPerson": null,
+      "notes": [
+        "Reverifică orele pe bilet"
+      ]
+    }
   ],
   "days": [
-    {"date":"2027-01-01", "place":"În tranzit", "theme":"Plecare", "activities":["Plecare din București cu Turkish Airlines spre Bangkok"], "intensity":"travel"},
-    {"date":"2027-01-02", "place":"Bangkok", "theme":"Sosire și acomodare", "activities":["Aterizare 04:30; transfer și odihnă", "După-amiază Chinatown", "Seara street food pe Yaowarat Road"], "intensity":"relaxed"},
-    {"date":"2027-01-03", "place":"Bangkok", "theme":"Bangkok istoric", "activities":["Grand Palace + Wat Phra Kaew", "Wat Pho", "Wat Arun cu traversarea râului", "Cină cu vedere la râu"], "walkingHours":"3–4, fragmentat", "intensity":"active"},
-    {"date":"2027-01-04", "place":"Bangkok", "theme":"Cartiere și canale", "activities":["Talad Noi, cafenele și piețe", "Tur cu barca în canalele Thonburi", "Opțional rooftop bar sau masaj"], "intensity":"balanced"},
-    {"date":"2027-01-05", "place":"Singapore", "theme":"Zbor matinal și Marina Bay", "activities":["Zbor AirAsia 07:00–10:30", "Transfer la hotel, prânz", "Marina Bay, Merlion", "Gardens by the Bay, spectacol de lumini"], "intensity":"travel"},
-    {"date":"2027-01-06", "place":"Singapore", "theme":"Cartiere culturale", "activities":["Chinatown", "Buddha Tooth Relic Temple", "Maxwell Food Centre", "Little India", "Kampong Glam + Haji Lane"], "walkingHours":"3–5 cu pauze și MRT", "intensity":"balanced"},
-    {"date":"2027-01-07", "place":"Singapore", "theme":"Hiking și grădini", "activities":["Southern Ridges + Henderson Waves", "Cloud Forest", "Flower Dome"], "walkingHours":"2–3", "intensity":"active"},
-    {"date":"2027-01-08", "place":"Ao Nang / Krabi", "theme":"Zbor spre Krabi", "activities":["Dimineață liberă în Singapore", "Zbor Scoot 16:50–17:40", "Transfer Krabi Airport → Ao Nang", "Cină și odihnă"], "intensity":"travel"},
-    {"date":"2027-01-09", "place":"Ao Nang / Krabi", "theme":"Railay și Phra Nang", "activities":["Long-tail boat spre Railay", "Railay West, Railay East și Phra Nang", "Plimbări, înot și relaxare"], "walkingHours":"2–3 cu pauze", "intensity":"balanced"},
-    {"date":"2027-01-10", "place":"Ao Nang / Krabi", "theme":"Mangrove și rural", "activities":["Tha Pom Khlong Song Nam", "Ao Thalane și zone rurale", "Opțional caiac"], "walkingHours":"2–3", "intensity":"balanced"},
-    {"date":"2027-01-11", "place":"Ao Nang / Krabi", "theme":"Pădure și Krabi Town", "activities":["Emerald Pool", "Izvoare termale în zona Khlong Thom", "Krabi Town, piețe și restaurante"], "walkingHours":"2–3 cumulat", "intensity":"balanced"},
-    {"date":"2027-01-12", "place":"Ko Yao Noi", "theme":"Transfer pe insulă", "activities":["Barcă Ao Nang → Manoh Pier", "Transfer la cazare", "Plajă și cină locală"], "intensity":"travel"},
-    {"date":"2027-01-13", "place":"Ko Yao Noi", "theme":"Explorare rurală cu bicicleta", "activities":["Tur prin sate, plantații și zone agricole", "Prânz local", "Plajă sau masaj"], "cyclingHours":"2–4", "intensity":"balanced"},
-    {"date":"2027-01-14", "place":"Ko Yao Noi", "theme":"Natură și relaxare", "activities":["Plimbare rurală, eventual cu ghid", "Plajă, piscină și restaurante locale"], "walkingHours":"2–3", "intensity":"relaxed"},
-    {"date":"2027-01-15", "place":"Phuket", "theme":"Transfer și plajă", "activities":["Speedboat Manoh Pier → Bang Rong Pier", "Taxi la hotel", "Plajă și apus"], "intensity":"travel"},
-    {"date":"2027-01-16", "place":"Phuket", "theme":"Pădure și cascade", "activities":["Khao Phra Thaeo Wildlife Sanctuary", "Bang Pae sau Ton Sai Waterfall", "După-amiază relaxată"], "walkingHours":"2–4 dacă traseul ales permite", "intensity":"active"},
-    {"date":"2027-01-17", "place":"Phuket", "theme":"Old Town și piața de duminică", "activities":["Plajă dimineața", "Phuket Old Town după-amiază", "Lard Yai Sunday Walking Street Market, dacă are loc", "Pregătire bagaje"], "intensity":"balanced"},
-    {"date":"2027-01-18", "place":"Plecare din Phuket", "theme":"Întoarcere", "activities":["La aeroport aproximativ 06:00", "Zbor Turkish Airlines HKT 09:00 spre București"], "intensity":"travel"}
+    {
+      "date": "2027-01-01",
+      "place": "În tranzit",
+      "theme": "Plecare",
+      "activities": [
+        "Plecare din București (OTP) la 10:00 cu TK1044",
+        "Escală la Istanbul (IST), apoi TK58 la 15:15 spre Bangkok"
+      ],
+      "intensity": "travel"
+    },
+    {
+      "date": "2027-01-02",
+      "place": "Bangkok",
+      "theme": "Sosire și acomodare",
+      "activities": [
+        "Aterizare BKK la 04:30",
+        "Taxi/Grab la Villa Mungkala și odihnă",
+        "Opțional Wat Saket după-amiaza",
+        "Seara street food pe Yaowarat / Chinatown"
+      ],
+      "intensity": "relaxed"
+    },
+    {
+      "date": "2027-01-03",
+      "place": "Bangkok",
+      "theme": "Bangkok istoric",
+      "activities": [
+        "Grand Palace + Wat Phra Kaew",
+        "Wat Pho",
+        "Feribot spre Wat Arun",
+        "Cină pe malul Chao Phraya"
+      ],
+      "intensity": "active",
+      "walkingHours": "3–4, fragmentat"
+    },
+    {
+      "date": "2027-01-04",
+      "place": "Bangkok",
+      "theme": "Cartiere și canale",
+      "activities": [
+        "Zona istorică Talad Noi",
+        "Prânz local",
+        "Tur cu barca pe canalele Thonburi",
+        "Masaj sau rooftop și culcare devreme"
+      ],
+      "intensity": "balanced"
+    },
+    {
+      "date": "2027-01-05",
+      "place": "Singapore",
+      "theme": "Zbor matinal și Marina Bay",
+      "activities": [
+        "Plecare de la hotelul din Bangkok spre DMK în jur de 03:00",
+        "FD359 DMK 07:00 → SIN 10:30",
+        "Bagaje lăsate la Park View Hotel; check-in de la 15:00",
+        "Merlion / Marina Bay",
+        "Gardens by the Bay și spectacolul de lumini"
+      ],
+      "intensity": "travel"
+    },
+    {
+      "date": "2027-01-06",
+      "place": "Singapore",
+      "theme": "Cartiere culturale",
+      "activities": [
+        "Chinatown și Buddha Tooth Relic Temple",
+        "Maxwell Food Centre",
+        "Little India",
+        "Kampong Glam / Haji Lane"
+      ],
+      "intensity": "balanced",
+      "walkingHours": "3–5, cu pauze și MRT"
+    },
+    {
+      "date": "2027-01-07",
+      "place": "Singapore",
+      "theme": "Hiking și grădini",
+      "activities": [
+        "Southern Ridges / Henderson Waves, dimineața",
+        "Cloud Forest",
+        "Flower Dome"
+      ],
+      "intensity": "active",
+      "walkingHours": "2–3"
+    },
+    {
+      "date": "2027-01-08",
+      "place": "Ao Nang / Krabi",
+      "theme": "Zbor spre Krabi",
+      "activities": [
+        "Dimineață în Singapore și check-out",
+        "TR548 SIN 16:50 → KBV 17:40",
+        "Formalități de reintrare în Thailanda",
+        "Taxi/transfer la Ao Nang, sosire seara"
+      ],
+      "intensity": "travel"
+    },
+    {
+      "date": "2027-01-09",
+      "place": "Ao Nang / Krabi",
+      "theme": "Railay și Phra Nang",
+      "activities": [
+        "Long-tail boat spre Railay West",
+        "Plimbare la plaja Phra Nang",
+        "Înot și relaxare"
+      ],
+      "intensity": "balanced",
+      "walkingHours": "2–3, cu pauze"
+    },
+    {
+      "date": "2027-01-10",
+      "place": "Ao Nang / Krabi",
+      "theme": "Dragon Crest",
+      "activities": [
+        "Drumeție de dimineață Dragon Crest / Khao Ngon Nak",
+        "După-amiază de recuperare pe plaja Tubkaek"
+      ],
+      "intensity": "active",
+      "activityStatus": "Ales, nerezervat"
+    },
+    {
+      "date": "2027-01-11",
+      "place": "Ao Nang / Krabi",
+      "theme": "Hong Islands",
+      "activities": [
+        "Excursie de o zi cu barca la Hong Islands",
+        "Hong Lagoon și Koh Hong",
+        "Opțional Lao Lading / Pak Bia, în funcție de tur"
+      ],
+      "intensity": "balanced",
+      "activityStatus": "Ales, nerezervat"
+    },
+    {
+      "date": "2027-01-12",
+      "place": "Khao Sok",
+      "theme": "Ao Nang → Khao Sok",
+      "activities": [
+        "Plecare din Ao Nang în jur de 08:30–09:00; drum de aprox. 2,5–4 ore",
+        "Prânz lângă satul Khao Sok",
+        "Check-in la Khao Sok Green Mountain View de la 14:00",
+        "Opțional 15:00–17:30: explorare scurtă cu scuterul în Khlong Sok, ziua și doar pe vreme bună (scuter nerezervat)",
+        "Cină în sat și odihnă"
+      ],
+      "intensity": "travel",
+      "activityStatus": "Planificat, nerezervat",
+      "scooter": true
+    },
+    {
+      "date": "2027-01-13",
+      "place": "Khao Sok",
+      "theme": "Junglă și plută de bambus",
+      "activities": [
+        "08:30–12:30: trekking ghidat de jumătate de zi în Khao Sok National Park",
+        "12:30–14:00: prânz și odihnă",
+        "14:00–16:30: plutire cu pluta de bambus pe râul Sok, cu transport local (orele se confirmă cu operatorul)",
+        "Cină și noapte la Khao Sok Green Mountain View"
+      ],
+      "intensity": "active",
+      "activityStatus": "Planificat, nerezervat",
+      "walkingHours": "3–4, trekking"
+    },
+    {
+      "date": "2027-01-14",
+      "place": "Khao Sok",
+      "theme": "Cheow Lan Lake, excursie de o zi",
+      "activities": [
+        "07:30–08:00: plecare în excursia organizată de o zi",
+        "Ratchaprapha Pier și long-tail boat pe Cheow Lan Lake",
+        "Stânci de calcar și Khao Sam Kler",
+        "Prânz, înot și/sau caiac, în funcție de tur",
+        "17:00–18:00: întoarcere la Khao Sok Green Mountain View"
+      ],
+      "intensity": "active",
+      "activityStatus": "Planificat, nerezervat"
+    },
+    {
+      "date": "2027-01-15",
+      "place": "Phuket",
+      "theme": "Khao Sok → Phuket",
+      "activities": [
+        "Mic dejun (neinclus la hotel) și check-out",
+        "În jur de 10:00: transfer rutier spre Phuket, aprox. 2,5–4 ore",
+        "După-amiază de plajă și odihnă"
+      ],
+      "intensity": "travel"
+    },
+    {
+      "date": "2027-01-16",
+      "place": "Phuket",
+      "theme": "Natură și plajă",
+      "activities": [
+        "Rezervația Khao Phra Thaeo / cascada Bang Pae",
+        "Plajă și relaxare"
+      ],
+      "intensity": "active",
+      "walkingHours": "2–4, dacă traseul ales permite"
+    },
+    {
+      "date": "2027-01-17",
+      "place": "Phuket",
+      "theme": "Old Town și piața de duminică",
+      "activities": [
+        "Plajă (sau opțional explorare cu scuterul, dacă permisul și asigurarea acoperă)",
+        "Phuket Old Town",
+        "Lard Yai Sunday Walking Street Market",
+        "Pregătire bagaje pentru zborul matinal"
+      ],
+      "intensity": "balanced",
+      "scooter": true
+    },
+    {
+      "date": "2027-01-18",
+      "place": "Plecare din Phuket",
+      "theme": "Întoarcere",
+      "activities": [
+        "La aeroportul HKT în jur de 06:00",
+        "TK167 HKT 08:55 → IST 15:50",
+        "TK1045 IST 19:55 → OTP 20:15"
+      ],
+      "intensity": "travel"
+    }
   ],
   "transfers": [
-    {"date":"2027-01-02", "route":"Bangkok BKK → hotel", "mode":"ground", "recommended":"Taxi oficial / Grab", "options":["Taxi", "Grab", "Airport Rail Link + BTS/MRT dacă circulă la ora respectivă"], "durationDoorToDoor":"aprox. 1–2 ore incluzând ieșirea din aeroport", "costEuroForTwo":[12,20], "status":"estimate", "statusRo":"Planificat"},
-    {"date":"2027-01-05", "route":"Hotel Bangkok → aeroportul de plecare", "mode":"ground", "recommended":"Taxi / Grab", "options":["Taxi", "Grab"], "durationDoorToDoor":"30–50 min de la hotel, variabil", "costEuroForTwo":[10,18], "status":"estimate; departure airport to verify", "statusRo":"De verificat"},
-    {"date":"2027-01-05", "route":"Changi SIN → hotel Singapore", "mode":"ground", "recommended":"MRT", "options":["MRT", "Taxi"], "durationDoorToDoor":"40–60 min MRT sau 20–35 min taxi", "costEuroForTwo":[3,5], "status":"estimate for MRT", "statusRo":"Planificat"},
-    {"date":"2027-01-08", "route":"Hotel Singapore → Changi SIN", "mode":"ground", "recommended":"MRT", "options":["MRT", "Taxi"], "durationDoorToDoor":"40–60 min MRT", "costEuroForTwo":[3,5], "status":"estimate for MRT", "statusRo":"Planificat"},
-    {"date":"2027-01-08", "route":"Krabi Airport KBV → hotel Ao Nang", "mode":"ground", "recommended":"Taxi", "options":["Shuttle/minivan", "Taxi", "Transfer privat"], "durationDoorToDoor":"35–50 min taxi; mai mult cu shuttle", "costEuroForTwo":[15,25], "status":"estimate for taxi", "statusRo":"Planificat"},
-    {"date":"2027-01-12", "route":"Hotel Ao Nang → hotel Ko Yao Noi", "mode":"boat", "recommended":"Transfer la Nopparat Thara Pier + speedboat la Manoh Pier + taxi pe insulă", "options":["Speedboat", "Bilet combinat hotel–hotel, dacă există"], "durationDoorToDoor":"2–3 ore incluzând așteptări", "costEuroForTwo":[35,50], "status":"estimated, boat timetable unconfirmed", "statusRo":"De verificat"},
-    {"date":"2027-01-15", "route":"Hotel Ko Yao Noi → hotel Phuket", "mode":"boat", "recommended":"Speedboat Manoh Pier → Bang Rong Pier + taxi", "options":["Speedboat public", "Transfer combinat"], "durationDoorToDoor":"1,5–3 ore incluzând așteptări", "costEuroForTwo":[35,65], "status":"estimated, boat timetable unconfirmed", "statusRo":"De verificat"},
-    {"date":"2027-01-18", "route":"Hotel Nai Yang → aeroport Phuket HKT", "mode":"ground", "recommended":"Shuttle de la hotel rezervat dinainte / taxi", "options":["Shuttle hotel", "Taxi"], "durationDoorToDoor":"10–20 min din Nai Yang", "costEuroForTwo":[5,15], "status":"estimate", "statusRo":"Planificat"}
+    {
+      "date": "2027-01-02",
+      "route": "Aeroport BKK → Villa Mungkala",
+      "mode": "ground",
+      "recommended": "Taxi / Grab direct (estimat 400–600 THB în total)",
+      "options": [
+        "Taxi",
+        "Grab"
+      ],
+      "durationDoorToDoor": "aprox. 35–55 min cu mașina, plus ieșirea din aeroport",
+      "costEuroForTwo": [12, 20],
+      "status": "estimate",
+      "statusRo": "Planificat"
+    },
+    {
+      "date": "2027-01-05",
+      "route": "Hotel Bangkok → aeroport DMK",
+      "mode": "ground",
+      "recommended": "Taxi / Grab, plecare în jur de 03:00",
+      "options": [
+        "Taxi",
+        "Grab"
+      ],
+      "durationDoorToDoor": "30–50 min de la hotel, variabil",
+      "costEuroForTwo": [10, 18],
+      "status": "estimate",
+      "statusRo": "Planificat"
+    },
+    {
+      "date": "2027-01-05",
+      "route": "Changi SIN → Park View Hotel (Bugis)",
+      "mode": "ground",
+      "recommended": "MRT prin Tanah Merah sau taxi",
+      "options": [
+        "MRT",
+        "Taxi"
+      ],
+      "durationDoorToDoor": "40–60 min MRT sau 20–35 min taxi",
+      "costEuroForTwo": [3, 5],
+      "status": "estimate for MRT",
+      "statusRo": "Planificat"
+    },
+    {
+      "date": "2027-01-08",
+      "route": "Hotel Singapore → Changi SIN",
+      "mode": "ground",
+      "recommended": "MRT",
+      "options": [
+        "MRT",
+        "Taxi"
+      ],
+      "durationDoorToDoor": "40–60 min MRT",
+      "costEuroForTwo": [3, 5],
+      "status": "estimate for MRT",
+      "statusRo": "Planificat"
+    },
+    {
+      "date": "2027-01-08",
+      "route": "Krabi Airport KBV → hotel Ao Nang",
+      "mode": "ground",
+      "recommended": "Taxi",
+      "options": [
+        "Shuttle/minivan",
+        "Taxi",
+        "Transfer privat"
+      ],
+      "durationDoorToDoor": "35–50 min taxi; mai mult cu shuttle",
+      "costEuroForTwo": [15, 25],
+      "status": "estimate for taxi",
+      "statusRo": "Planificat"
+    },
+    {
+      "date": "2027-01-12",
+      "route": "Hotel Ao Nang → Khao Sok Green Mountain View",
+      "mode": "ground",
+      "recommended": "Transfer rutier, plecare 08:30–09:00",
+      "options": [
+        "Operator de stabilit"
+      ],
+      "durationDoorToDoor": "aprox. 2,5–4 ore",
+      "costEuroForTwo": null,
+      "status": "operator pending",
+      "statusRo": "De rezervat"
+    },
+    {
+      "date": "2027-01-15",
+      "route": "Hotel Khao Sok → hotel Phuket",
+      "mode": "ground",
+      "recommended": "Transfer rutier, plecare în jur de 10:00",
+      "options": [
+        "Operator de stabilit"
+      ],
+      "durationDoorToDoor": "aprox. 2,5–4 ore, în funcție de hotelul din Phuket și trafic",
+      "costEuroForTwo": null,
+      "status": "operator pending",
+      "statusRo": "De rezervat"
+    },
+    {
+      "date": "2027-01-18",
+      "route": "Hotel Phuket → aeroport HKT",
+      "mode": "ground",
+      "recommended": "Shuttle de la hotel rezervat dinainte / taxi",
+      "options": [
+        "Shuttle hotel",
+        "Taxi"
+      ],
+      "durationDoorToDoor": "10–20 min din Nai Yang",
+      "costEuroForTwo": [5, 15],
+      "status": "estimate",
+      "statusRo": "Planificat"
+    }
   ],
   "budget": {
-    "currency":"EUR", "forTravelers":2, "excludes":["Zborurile Turkish Airlines din/spre România", "Cumpărături mari", "Asigurarea (nebugetată explicit)", "Taxe pentru bagaje suplimentare"],
-    "targetTotalEuro":3500,
-    "targetBreakdownEuro":{"accommodation":1500,"foodAndDrinks":600,"activitiesAndEntertainment":450,"transportIncludingRegionalFlights":780,"miscellaneous":170},
-    "scenarioEstimatesEuro":{"economy":2570,"comfortable":4615},
-    "accommodationByDestinationEuro":{"bangkok":{"nights":3,"perRoomNight":[55,95],"total":[165,285]},"singapore":{"nights":3,"perRoomNight":[100,160],"total":[300,480]},"krabi":{"nights":4,"perRoomNight":[65,115],"total":[260,460]},"yaonoi":{"nights":3,"perRoomNight":[60,120],"total":[180,360]},"phuket":{"nights":3,"perRoomNight":[65,120],"total":[195,360]}},
-    "foodEuroForTwoByDestination":{"bangkok":[60,105],"singapore":[105,195],"krabi":[100,180],"yaonoi":[75,135],"phuket":[90,165]},
-    "activitiesEuroForTwoByDestination":{"bangkok":[50,110],"singapore":[80,170],"krabi":[80,200],"yaonoi":[20,90],"phuket":[30,120]},
-    "regionalFlightsQuotedUsdForTwo":{"airAsia":250,"scoot":200,"total":450},
-    "mainTransferBudgetEuroForTwo":{"low":118,"high":203},
-    "localTransportAndExcursionsBudgetEuroForTwo":{"low":150,"high":330},
-    "defaultExchangeRates":{"note":"Presupuneri editabile, nu cursuri reale. Actualizează înainte de calcule.", "EURperUSD":0.86, "EURperTHB":0.026, "EURperSGD":0.66},
-    "notes":["Intervalele scenariilor sunt aproximative; categoriile pot avea rotunjiri diferite față de subintervalele pe destinații", "Nu aduna cotațiile în USD direct cu cheltuielile în EUR fără o presupunere de curs", "Evită dubla numărare a transportului local și a prețurilor de excursii"]
+    "currency": "EUR",
+    "forTravelers": 2,
+    "excludes": [
+      "Zborurile Turkish Airlines din/spre România",
+      "Cumpărături mari",
+      "Asigurarea (nebugetată explicit)",
+      "Taxe pentru bagaje suplimentare"
+    ],
+    "targetTotalEuro": 3500,
+    "targetBreakdownEuro": {
+      "accommodation": 1500,
+      "foodAndDrinks": 600,
+      "activitiesAndEntertainment": 450,
+      "transportIncludingRegionalFlights": 780,
+      "miscellaneous": 170
+    },
+    "scenarioEstimatesEuro": {
+      "economy": 2570,
+      "comfortable": 4615
+    },
+    "accommodationByDestinationEuro": {
+      "bangkok": {
+        "nights": 4,
+        "perRoomNight": [55, 95],
+        "total": [220, 380]
+      },
+      "singapore": {
+        "nights": 3,
+        "perRoomNight": [100, 160],
+        "total": [300, 480]
+      },
+      "krabi": {
+        "nights": 4,
+        "perRoomNight": [65, 115],
+        "total": [260, 460]
+      },
+      "phuket": {
+        "nights": 3,
+        "perRoomNight": [65, 120],
+        "total": [195, 360]
+      }
+    },
+    "foodEuroForTwoByDestination": {
+      "bangkok": [60, 105],
+      "singapore": [105, 195],
+      "krabi": [100, 180],
+      "phuket": [90, 165]
+    },
+    "activitiesEuroForTwoByDestination": {
+      "bangkok": [50, 110],
+      "singapore": [80, 170],
+      "krabi": [80, 200],
+      "phuket": [30, 120]
+    },
+    "regionalFlightsQuotedUsdForTwo": {
+      "airAsia": 250,
+      "scoot": 200,
+      "total": 450
+    },
+    "mainTransferBudgetEuroForTwo": {
+      "low": 48,
+      "high": 88
+    },
+    "localTransportAndExcursionsBudgetEuroForTwo": {
+      "low": 150,
+      "high": 330
+    },
+    "defaultExchangeRates": {
+      "note": "Presupuneri editabile, nu cursuri reale. Actualizează înainte de calcule.",
+      "EURperUSD": 0.86,
+      "EURperTHB": 0.026,
+      "EURperSGD": 0.66
+    },
+    "notes": [
+      "Intervalele scenariilor sunt aproximative; categoriile pot avea rotunjiri diferite față de subintervalele pe destinații",
+      "Nu aduna cotațiile în USD direct cu cheltuielile în EUR fără o presupunere de curs",
+      "Evită dubla numărare a transportului local și a prețurilor de excursii",
+      "Ținta și scenariile au fost calculate pentru ruta anterioară, cu 16 nopți; nu au fost recalculate pentru Khao Sok și a 4-a noapte la Bangkok",
+      "Pentru Khao Sok (cazare, mâncare, activități, transferuri rutiere din 12 și 15 ianuarie) nu există încă estimări",
+      "Intervalele de cazare sunt estimări de planificare, nu sumele rezervărilor"
+    ]
   },
   "luggage": {
-    "travelers":2,
-    "planned":[{"id":"rab","model":"Rab Expedition II Kitbag","volumeLiters":50,"count":1,"dimensionsCm":"NESIGUR: lungime observată 65 cm; o discuție anterioară indica 55 × 32 × 27 — măsoară geanta reală"},{"id":"forclaz","model":"Forclaz Travel 500 Organizer","volumeLiters":40,"count":1,"dimensionsCm":"Citat anterior 55 × 32 × 27; verifică modelul exact"}],
-    "optional":[{"id":"deuter","model":"Deuter Trans Alpine 22 SL","volumeLiters":22,"count":1,"dimensionsCm":"50 × 26 × 20, verifică revizia"}],
-    "airlineLimits":[
-      {"id":"airasia","airline":"Thai AirAsia","flightId":"f2","combinedCarryOnKgPerPerson":7,"mainBagMaxCm":[56,36,23],"personalItemMaxCm":[40,30,10]},
-      {"id":"scoot","airline":"Scoot (Economy)","flightId":"f3","combinedCarryOnKgPerPerson":10,"mainBagMaxCm":[54,38,23],"personalItemMaxCm":[40,30,10]}
+    "travelers": 2,
+    "planned": [
+      {
+        "id": "rab",
+        "model": "Rab Expedition II Kitbag",
+        "volumeLiters": 50,
+        "count": 1,
+        "dimensionsCm": "NESIGUR: lungime observată 65 cm; o discuție anterioară indica 55 × 32 × 27 — măsoară geanta reală"
+      },
+      {
+        "id": "forclaz",
+        "model": "Forclaz Travel 500 Organizer",
+        "volumeLiters": 40,
+        "count": 1,
+        "dimensionsCm": "Citat anterior 55 × 32 × 27; verifică modelul exact"
+      }
     ],
-    "rulesToVerify":["Thai AirAsia: bază 7 kg bagaj de mână combinat per pasager, geantă principală max 56 × 36 × 23 cm, obiect personal max 40 × 30 × 10 cm", "Scoot Economy: bază 10 kg bagaj de mână combinat per pasager, geantă principală max 54 × 38 × 23 cm, obiect personal max 40 × 30 × 10 cm", "Orice depășire de dimensiune poate duce la taxă la poartă; nu presupune că micile depășiri sunt tolerate"]
+    "optional": [
+      {
+        "id": "deuter",
+        "model": "Deuter Trans Alpine 22 SL",
+        "volumeLiters": 22,
+        "count": 1,
+        "dimensionsCm": "50 × 26 × 20, verifică revizia"
+      }
+    ],
+    "airlineLimits": [
+      {
+        "id": "airasia",
+        "airline": "Thai AirAsia",
+        "flightId": "fd359",
+        "combinedCarryOnKgPerPerson": 7,
+        "mainBagMaxCm": [56, 36, 23],
+        "personalItemMaxCm": [40, 30, 10]
+      },
+      {
+        "id": "scoot",
+        "airline": "Scoot (Economy)",
+        "flightId": "tr548",
+        "combinedCarryOnKgPerPerson": 10,
+        "mainBagMaxCm": [54, 38, 23],
+        "personalItemMaxCm": [40, 30, 10]
+      }
+    ],
+    "rulesToVerify": [
+      "Thai AirAsia: bază 7 kg bagaj de mână combinat per pasager, geantă principală max 56 × 36 × 23 cm, obiect personal max 40 × 30 × 10 cm",
+      "Scoot Economy: bază 10 kg bagaj de mână combinat per pasager, geantă principală max 54 × 38 × 23 cm, obiect personal max 40 × 30 × 10 cm",
+      "Orice depășire de dimensiune poate duce la taxă la poartă; nu presupune că micile depășiri sunt tolerate"
+    ]
   },
   "checklist": [
-    {"id":"check-airasia","label":"Rezervă / confirmă Bangkok → Singapore, 5 ianuarie, Thai AirAsia","done":false},
-    {"id":"check-scoot","label":"Rezervă / confirmă Singapore → Krabi, 8 ianuarie, Scoot","done":false},
-    {"id":"check-hotel-bkk","label":"Hotel Bangkok: confirmă accesul la cameră foarte devreme pe 2 ianuarie","done":false},
-    {"id":"check-hotels","label":"Rezervă hotelurile Bangkok, Singapore, Ao Nang, Ko Yao Noi, Phuket","done":false},
-    {"id":"check-boat-12","label":"Confirmă barca Ao Nang → Ko Yao Noi pe 12 ianuarie","done":false},
-    {"id":"check-boat-15","label":"Confirmă barca Ko Yao Noi → Phuket pe 15 ianuarie","done":false},
-    {"id":"check-bag","label":"Măsoară și cântărește bagajele; verifică regulile AirAsia și Scoot","done":false},
-    {"id":"check-thai-arrival","label":"Verifică și completează TDAC pentru fiecare intrare în Thailanda, la datele admise","done":false},
-    {"id":"check-sg-arrival","label":"Verifică și completează SG Arrival Card înainte de intrarea în Singapore","done":false},
-    {"id":"check-insurance","label":"Asigurare de călătorie și eventual acoperire pentru hiking","done":false},
-    {"id":"check-hkt-transfer","label":"Rezervă transfer matinal la aeroportul Phuket pentru 18 ianuarie","done":false}
+    {
+      "id": "check-tickets",
+      "label": "Verifică biletele de avion (toate cele 6 segmente), regulile de bagaje și valabilitatea pașapoartelor",
+      "done": false
+    },
+    {
+      "id": "check-airasia",
+      "label": "Confirmă biletul Bangkok DMK → Singapore, 5 ianuarie, FD359",
+      "done": false
+    },
+    {
+      "id": "check-scoot",
+      "label": "Confirmă biletul Singapore → Krabi, 8 ianuarie, TR548",
+      "done": false
+    },
+    {
+      "id": "check-hotel-bkk",
+      "label": "Villa Mungkala: confirmă sosirea foarte devreme pe 2 ianuarie (06:30–07:00)",
+      "done": false
+    },
+    {
+      "id": "check-hotel-aonang",
+      "label": "Rezervă hotelul din Ao Nang (8–12 ianuarie)",
+      "done": false
+    },
+    {
+      "id": "check-hotel-phuket",
+      "label": "Rezervă hotelul din Phuket (15–18 ianuarie)",
+      "done": false
+    },
+    {
+      "id": "check-transfer-12",
+      "label": "Rezervă transferul rutier Ao Nang → Khao Sok, 12 ianuarie",
+      "done": false
+    },
+    {
+      "id": "check-trek-13",
+      "label": "Rezervă trekkingul și pluta de bambus, 13 ianuarie (confirmă orele)",
+      "done": false
+    },
+    {
+      "id": "check-lake-14",
+      "label": "Rezervă excursia de o zi pe Cheow Lan Lake, 14 ianuarie",
+      "done": false
+    },
+    {
+      "id": "check-transfer-15",
+      "label": "Rezervă transferul rutier Khao Sok → Phuket, 15 ianuarie",
+      "done": false
+    },
+    {
+      "id": "check-hong-11",
+      "label": "Rezervă excursia la Hong Islands, 11 ianuarie",
+      "done": false
+    },
+    {
+      "id": "check-scooter",
+      "label": "Dacă închiriați scuter: permis, permis internațional, asigurare, cască",
+      "done": false
+    },
+    {
+      "id": "check-tdac-1",
+      "label": "TDAC, prima intrare în Thailanda (sosire 2 ianuarie)",
+      "done": false,
+      "windowStart": "2026-12-31",
+      "url": "https://tdac.immigration.go.th/"
+    },
+    {
+      "id": "check-sg-arrival",
+      "label": "SG Arrival Card (sosire 5 ianuarie)",
+      "done": false,
+      "windowStart": "2027-01-03",
+      "url": "https://eservices.ica.gov.sg/sgarrivalcard/"
+    },
+    {
+      "id": "check-tdac-2",
+      "label": "TDAC, a doua intrare în Thailanda (sosire 8 ianuarie)",
+      "done": false,
+      "windowStart": "2027-01-06",
+      "url": "https://tdac.immigration.go.th/"
+    },
+    {
+      "id": "check-bag",
+      "label": "Măsoară și cântărește bagajele; verifică regulile AirAsia și Scoot",
+      "done": false
+    },
+    {
+      "id": "check-insurance",
+      "label": "Asigurare de călătorie și eventual acoperire pentru hiking",
+      "done": false
+    },
+    {
+      "id": "check-hkt-transfer",
+      "label": "Rezervă transfer matinal la aeroportul Phuket pentru 18 ianuarie",
+      "done": false
+    }
   ],
   "assumptions": [
-    "Niciun zbor regional, hotel sau barcă nu este marcat ca rezervat; statusurile se actualizează în acest fișier.",
-    "Zborurile Turkish Airlines sunt date furnizate de voi, neconfirmate independent; ora plecării din București și ora sosirii înapoi lipsesc.",
-    "Aeroportul de plecare AirAsia din Bangkok este presupus DMK — verifică pe bilet.",
-    "Operatorii și orarele bărcilor din 12 și 15 ianuarie nu sunt confirmate.",
-    "Toate costurile sunt estimări de planificare, nu chitanțe sau oferte.",
+    "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore) și Khao Sok Green Mountain View. Hotelurile din Ao Nang și Phuket sunt de rezervat.",
+    "Zborurile sunt detalii de itinerar; emiterea biletelor nu este verificată pentru niciun segment.",
+    "Ora de sosire a TK1044 la Istanbul lipsește; orele TK167 și TK1045 se reverifică pe bilet.",
+    "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
+    "Operatorii transferurilor rutiere din 12 și 15 ianuarie sunt de stabilit, iar costurile lor nu sunt estimate.",
+    "Toate costurile sunt estimări de planificare; ținta de buget nu a fost recalculată după schimbarea rutei.",
     "Cursurile de schimb din pagina Buget sunt presupuneri editabile.",
     "Dimensiunile genților Rab și Forclaz trebuie măsurate pe modelele fizice (lungimea Rab: 55 sau 65 cm?).",
     "Regulile de bagaje AirAsia și Scoot trebuie verificate pe site-urile oficiale înainte de zbor.",
-    "TDAC poate fi necesar la ambele intrări în Thailanda (2 și 8 ianuarie); SG Arrival Card pentru 5 ianuarie — verifică cerințele oficiale.",
-    "Coordonatele de pe hartă sunt aproximative (zone, nu hoteluri).",
-    "Piața Lard Yai din 17 ianuarie depinde de program — verifică local."
+    "Piața Lard Yai din 17 ianuarie depinde de program — verifică local.",
+    "Datele de deschidere pentru TDAC și SG Arrival Card se verifică pe site-urile oficiale.",
+    "Pe hartă, Ao Nang, Phuket și Cheow Lan Lake au poziții aproximative."
   ],
   "officialLinks": [
-    {"label":"AirAsia", "url":"https://www.airasia.com/"},
-    {"label":"Scoot", "url":"https://www.flyscoot.com/"},
-    {"label":"Thailand Digital Arrival Card", "url":"https://tdac.immigration.go.th/"},
-    {"label":"Singapore Arrival Card", "url":"https://eservices.ica.gov.sg/sgarrivalcard/"}
+    {
+      "label": "AirAsia",
+      "url": "https://www.airasia.com/"
+    },
+    {
+      "label": "Scoot",
+      "url": "https://www.flyscoot.com/"
+    },
+    {
+      "label": "Thailand Digital Arrival Card",
+      "url": "https://tdac.immigration.go.th/"
+    },
+    {
+      "label": "Singapore Arrival Card",
+      "url": "https://eservices.ica.gov.sg/sgarrivalcard/"
+    }
   ],
-  "disclaimer":"Acesta este un plan, nu un set de rezervări confirmate. Prețurile, orele de transport și regulile de intrare se verifică la operatorii oficiali înainte de cumpărare și călătorie."
+  "disclaimer": "Plan personal: doar elementele marcate „Rezervat” sunt confirmate. Prețurile, orele de transport și regulile de intrare se verifică la sursele oficiale înainte de cumpărare și călătorie.",
+  "safety": {
+    "scooter": "Scuterul este opțional, doar ziua și pe vreme bună; nu e mijloc de transfer. Verificați categoria corectă de permis pentru motocicletă, permisul internațional recunoscut în Thailanda, acoperirea asigurării (închiriere și călătorie), casca și starea drumului."
+  }
 }

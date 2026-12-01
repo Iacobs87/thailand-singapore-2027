@@ -5,8 +5,8 @@ import { flightDuration, formatDate, rangeEur, timeOf, trip, TZ_LABEL } from "@/
 export const metadata: Metadata = { title: "Transport" };
 
 export default function Transport() {
-  const totalLo = trip.transfers.reduce((s, t) => s + t.costEuroForTwo[0], 0);
-  const totalHi = trip.transfers.reduce((s, t) => s + t.costEuroForTwo[1], 0);
+  const totalLo = trip.transfers.reduce((s, t) => s + (t.costEuroForTwo?.[0] ?? 0), 0);
+  const totalHi = trip.transfers.reduce((s, t) => s + (t.costEuroForTwo?.[1] ?? 0), 0);
   return (
     <>
       <PageTitle
@@ -24,7 +24,9 @@ export default function Transport() {
                 <div>
                   <p className="text-xs font-medium uppercase tracking-wide text-coral-600">{formatDate(f.date)}</p>
                   <h3 className="font-semibold text-lagoon-900">{f.route}</h3>
-                  <p className="text-sm text-stone-600">{f.airline}</p>
+                  <p className="text-sm text-stone-600">
+                    {f.airline} · <strong>{f.flightNumber}</strong>
+                  </p>
                 </div>
                 <StatusBadge status={f.statusRo} />
               </div>
@@ -59,7 +61,7 @@ export default function Transport() {
                   <span className="text-stone-500">— nu e preț de rezervare</span>
                 </p>
               )}
-              {f.notes && (
+              {f.notes && f.notes.length > 0 && (
                 <ul className="mt-2 space-y-0.5 text-sm text-stone-600">
                   {f.notes.map((n) => (
                     <li key={n}>• {n}</li>
@@ -71,7 +73,7 @@ export default function Transport() {
         })}
       </div>
 
-      <SectionTitle>Transferuri terestre și cu barca</SectionTitle>
+      <SectionTitle>Transferuri terestre</SectionTitle>
       <div className="space-y-3">
         {trip.transfers.map((t) => (
           <Card key={t.date + t.route}>
@@ -99,17 +101,26 @@ export default function Transport() {
               </div>
             </dl>
             <p className="mt-2 text-sm text-stone-600">Variante: {t.options.join(" · ")}</p>
-            {t.mode === "boat" && (
+            {t.statusRo === "De rezervat" && (
               <div className="mt-2">
-                <Note tone="warn">Operatorul, orarul și disponibilitatea bărcii nu sunt confirmate. Verifică cu hotelul sau la ghișeu.</Note>
+                <Note tone="warn">Operatorul și costul sunt de stabilit; transferul nu este rezervat.</Note>
               </div>
             )}
           </Card>
         ))}
       </div>
       <p className="mt-3 text-sm text-stone-600">
-        Total estimat transferuri (fără zboruri): <strong>{rangeEur([totalLo, totalHi])}</strong> pentru 2 persoane.
+        Total estimat transferuri (fără zboruri): <strong>{rangeEur([totalLo, totalHi])}</strong> pentru 2 persoane. Nu include
+        transferurile din 12 și 15 ianuarie, care nu au încă o estimare.
       </p>
+
+      <div className="mt-3 space-y-2">
+        <Note>
+          <strong>14 ianuarie:</strong> Cheow Lan Lake este o excursie organizată de o zi (07:30–08:00 → 17:00–18:00), cu întoarcere la
+          Khao Sok Green Mountain View. Nu este rezervată încă.
+        </Note>
+        <Note tone="warn">🛵 {trip.safety.scooter}</Note>
+      </div>
 
       <SectionTitle>Linkuri oficiale</SectionTitle>
       <ul className="flex flex-wrap gap-3 text-sm">

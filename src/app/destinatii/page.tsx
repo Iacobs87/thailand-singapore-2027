@@ -8,15 +8,15 @@ const GRADIENTS: Record<string, string> = {
   bangkok: "from-amber-400 via-orange-400 to-rose-500",
   singapore: "from-sky-400 via-indigo-400 to-violet-500",
   krabi: "from-lagoon-200 via-lagoon-500 to-lagoon-700",
-  yaonoi: "from-emerald-300 via-teal-400 to-cyan-600",
+  khaosok: "from-emerald-500 via-emerald-600 to-teal-800",
   phuket: "from-orange-300 via-coral-500 to-pink-600",
 };
-const EMOJI: Record<string, string> = { bangkok: "🛕", singapore: "🌆", krabi: "🧗", yaonoi: "🚲", phuket: "🌅" };
+const EMOJI: Record<string, string> = { bangkok: "🛕", singapore: "🌆", krabi: "🧗", khaosok: "🌿", phuket: "🌅" };
 
 export default function Destinatii() {
   return (
     <>
-      <PageTitle title="Destinații" subtitle="Zone recomandate pentru cazare, ce vedeți și cum vă deplasați. Hotelurile nu sunt încă rezervate." />
+      <PageTitle title="Destinații" subtitle="Cazarea, ce vedeți și cum vă deplasați. Hotelurile din Ao Nang și Phuket sunt încă de rezervat." />
       <div className="space-y-4">
         {trip.destinations.map((d, i) => {
           const acc = trip.budget.accommodationByDestinationEuro[d.id];
@@ -40,6 +40,21 @@ export default function Destinatii() {
                 <div className="grid gap-4 p-4 sm:grid-cols-3 sm:p-5">
                   <div>
                     <h3 className="mb-1 text-sm font-semibold text-lagoon-900">Unde să stați</h3>
+                    {d.hotel && (
+                      <div className="text-sm">
+                        <p className="font-medium">
+                          🏨 {d.hotel.url ? <ExtLink href={d.hotel.url}>{d.hotel.name}</ExtLink> : d.hotel.name}
+                        </p>
+                        <p className="text-stone-600">{d.hotel.address}</p>
+                        {d.hotel.checkInTime && <p>Check-in: {d.hotel.checkInTime}</p>}
+                        {d.hotel.checkOutTime && <p>Check-out: {d.hotel.checkOutTime}</p>}
+                        <ul className="mt-1 space-y-0.5 text-stone-600">
+                          {d.hotel.details.map((x) => (
+                            <li key={x}>• {x}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
                     <ul className="space-y-0.5 text-sm">
                       {d.suggestedAreas.map((a) => (
                         <li key={a}>
@@ -51,7 +66,7 @@ export default function Destinatii() {
                       <span>Hotel:</span>
                       <StatusBadge status={d.hotelStatus} />
                     </div>
-                    {acc && <p className="mt-1 text-xs text-stone-500">Estimare cazare: {rangeEur(acc.total)} total</p>}
+                    {acc && !d.hotel && <p className="mt-1 text-xs text-stone-500">Estimare cazare: {rangeEur(acc.total)} total</p>}
                   </div>
                   <div>
                     <h3 className="mb-1 text-sm font-semibold text-lagoon-900">Ce vedeți</h3>

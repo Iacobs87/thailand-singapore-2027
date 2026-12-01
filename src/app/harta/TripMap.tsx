@@ -8,6 +8,7 @@ type View = "all" | "andaman";
 
 const LEG_STYLE = {
   flight: { color: "#e8664a", dashArray: "6 8", weight: 2.5 },
+  excursion: { color: "#7c3aed", dashArray: "2 6", weight: 3 },
   boat: { color: "#0284c7", dashArray: "2 6", weight: 3 },
   ground: { color: "#146864", dashArray: undefined, weight: 3 },
 } as const;
@@ -40,8 +41,8 @@ export function TripMap() {
         if (a && b) L.polyline([a, b], { ...LEG_STYLE[leg.mode], opacity: 0.9 }).addTo(map);
       }
       for (const p of trip.mapPoints) {
-        L.circleMarker(p.coordinates, { radius: 5, color: "#fff", weight: 2, fillColor: p.kind === "airport" ? "#e8664a" : "#0284c7", fillOpacity: 1 })
-          .bindPopup(`${p.kind === "airport" ? "✈️" : "⛴️"} ${p.label}`)
+        L.circleMarker(p.coordinates, { radius: 5, color: "#fff", weight: 2, fillColor: p.kind === "airport" ? "#e8664a" : "#7c3aed", fillOpacity: 1 })
+          .bindPopup(`${p.kind === "airport" ? "✈️" : "🛶"} ${p.label}`)
           .addTo(map);
       }
       trip.destinations.forEach((d, i) => {
@@ -52,7 +53,7 @@ export function TripMap() {
           iconAnchor: [13, 13],
         });
         L.marker(d.coordinates, { icon, title: d.name })
-          .bindPopup(`<strong>${i + 1}. ${d.name}</strong><br>${d.checkIn.slice(8)}–${d.checkOut.slice(8)} ian. · ${d.nights} nopți<br><em>Zonă aproximativă</em>`)
+          .bindPopup(`<strong>${i + 1}. ${d.name}</strong><br>${d.checkIn.slice(8)}–${d.checkOut.slice(8)} ian. · ${d.nights} nopți<br>${d.hotel ? `${d.hotel.name}<br>${d.hotel.address}` : "<em>Zonă aproximativă, hotel de stabilit</em>"}`)
           .addTo(map);
       });
       fit(map, "all", L);
@@ -77,7 +78,7 @@ export function TripMap() {
         {(
           [
             ["all", "Tot traseul"],
-            ["andaman", "Krabi – Ko Yao Noi – Phuket"],
+            ["andaman", "Krabi – Khao Sok – Phuket"],
           ] as const
         ).map(([v, label]) => (
           <button
@@ -100,7 +101,7 @@ export function TripMap() {
           <span className="text-coral-600">╍╍</span> zbor
         </li>
         <li>
-          <span className="text-sky-600">┈┈</span> barcă
+          <span className="text-violet-600">┈┈</span> excursie de o zi (dus-întors)
         </li>
       </ul>
     </div>
@@ -108,7 +109,7 @@ export function TripMap() {
 }
 
 function fit(map: import("leaflet").Map, view: View, L: typeof import("leaflet")) {
-  const ids = view === "all" ? null : ["krabi", "yaonoi", "phuket", "kbv", "hkt", "nopparat", "manoh", "bangrong"];
+  const ids = view === "all" ? null : ["krabi", "khaosok", "phuket", "kbv", "hkt", "cheowlan"];
   const pts = [...trip.destinations, ...trip.mapPoints].filter((p) => !ids || ids.includes(p.id)).map((p) => p.coordinates);
   map.fitBounds(L.latLngBounds(pts), { padding: [30, 30] });
 }

@@ -29,7 +29,7 @@ export function movements(): TimelineItem[] {
         kind: "flight",
         date,
         flight: f,
-        title: `${f.airline}: ${f.route}`,
+        title: `${f.airline} ${f.flightNumber}: ${f.route}`,
         when: `${timeOf(f.departureLocal)} → ${timeOf(f.arrivalLocal)}${dur ? ` · zbor ${dur}` : ""}`,
         status: f.statusRo,
       });

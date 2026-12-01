@@ -26,7 +26,7 @@ export default function Print() {
             <tr key={f.id} className="border-b border-stone-100 align-top">
               <td className="py-1 pr-2 whitespace-nowrap">{formatDate(f.date, true)}</td>
               <td className="py-1 pr-2">
-                {f.airline} — {f.route}
+                {f.airline} {f.flightNumber} — {f.route}
               </td>
               <td className="py-1 pr-2 whitespace-nowrap tabular-nums">
                 {timeOf(f.departureLocal)} → {timeOf(f.arrivalLocal)}
@@ -41,6 +41,24 @@ export default function Print() {
         </tbody>
       </table>
 
+      <h2 className="mt-5 border-b pb-1 text-lg font-semibold">Cazare</h2>
+      <table className="mt-2 w-full">
+        <tbody>
+          {trip.destinations.map((d) => (
+            <tr key={d.id} className="border-b border-stone-100 align-top">
+              <td className="py-1 pr-2 whitespace-nowrap">
+                {formatDate(d.checkIn, true)} → {formatDate(d.checkOut, true)}
+              </td>
+              <td className="py-1 pr-2">
+                {d.name}: {d.hotel?.name ?? "hotel de stabilit"}
+                {d.hotel && <span className="block text-stone-500">{d.hotel.address}</span>}
+              </td>
+              <td className="py-1">{d.hotelStatus}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
       <h2 className="mt-5 border-b pb-1 text-lg font-semibold">Itinerar</h2>
       {trip.days.map((d) => (
         <div key={d.date} className="print-break border-b border-stone-100 py-1.5">
@@ -48,6 +66,7 @@ export default function Print() {
             Ziua {dayNumber(d.date)} · {formatDate(d.date)} — {d.place}: {d.theme}
           </p>
           <p className="text-stone-700">{d.activities.join(" · ")}</p>
+          {d.activityStatus && <p className="text-stone-500">Activități: {d.activityStatus.toLowerCase()}</p>}
         </div>
       ))}
 

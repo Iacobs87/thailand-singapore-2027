@@ -1,18 +1,20 @@
 import raw from "@/data/trip-data.json";
-import type { Day, Intensity, Timezone, TripData } from "./trip-types";
+import type { Day, Destination, Intensity, Timezone, TripData } from "./trip-types";
 
 export const trip = raw as unknown as TripData;
 
-/** Fixed UTC offsets. Thailand and Singapore have no DST; Romania is UTC+2 in January. */
+/** Fixed UTC offsets. Thailand, Singapore and Turkey have no DST; Romania is UTC+2 in January. */
 const UTC_OFFSET_HOURS: Record<Timezone, number> = {
   "Asia/Bangkok": 7,
   "Asia/Singapore": 8,
+  "Europe/Istanbul": 3,
   "Europe/Bucharest": 2,
 };
 
 export const TZ_LABEL: Record<Timezone, string> = {
   "Asia/Bangkok": "ora Thailandei (UTC+7)",
   "Asia/Singapore": "ora Singapore (UTC+8)",
+  "Europe/Istanbul": "ora Turciei (UTC+3)",
   "Europe/Bucharest": "ora României (UTC+2)",
 };
 
@@ -72,8 +74,13 @@ export function isOptional(activity: string): boolean {
   return /^opțional/i.test(activity.trim());
 }
 
+/** First day actually spent there (Bangkok's first paid night is before landing). */
+export function arrivalOf(d: Destination): string {
+  return d.arrivalDate ?? d.checkIn;
+}
+
 export function destinationForDate(iso: string) {
-  return trip.destinations.find((d) => iso >= d.checkIn && iso < d.checkOut);
+  return trip.destinations.find((d) => iso >= arrivalOf(d) && iso < d.checkOut);
 }
 
 export function timezoneForDay(day: Day): Timezone {
@@ -92,7 +99,9 @@ export function money(n: number, currency: string): string {
   }).format(n);
 }
 
-export function rangeEur([lo, hi]: [number, number]): string {
+export function rangeEur(range: [number, number] | null | undefined): string {
+  if (!range) return "fără estimare";
+  const [lo, hi] = range;
   return `${eur(lo)} – ${eur(hi)}`;
 }
 

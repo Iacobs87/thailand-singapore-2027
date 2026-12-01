@@ -2,7 +2,7 @@
 import { useRef, useState } from "react";
 import { Card, ExtLink, SectionTitle } from "@/components/ui";
 import { progress, useChecklist } from "@/lib/checklist-state";
-import { trip } from "@/lib/trip";
+import { formatDate, trip } from "@/lib/trip";
 import { STORAGE_PREFIX, useLocalStorage } from "@/lib/useLocalStorage";
 
 export function Checklist() {
@@ -22,6 +22,8 @@ export function Checklist() {
             <CheckRow
               key={c.id}
               label={c.label}
+              hint={c.windowStart && `Se poate completa din ${formatDate(c.windowStart)}`}
+              url={c.url}
               checked={!!state.done[c.id]}
               onToggle={(v) => setState({ ...state, done: { ...state.done, [c.id]: v } })}
             />
@@ -88,11 +90,15 @@ export function Checklist() {
 
 function CheckRow({
   label,
+  hint,
+  url,
   checked,
   onToggle,
   onDelete,
 }: {
   label: string;
+  hint?: string;
+  url?: string;
   checked: boolean;
   onToggle: (v: boolean) => void;
   onDelete?: () => void;
@@ -106,8 +112,16 @@ function CheckRow({
           onChange={(e) => onToggle(e.target.checked)}
           className="mt-0.5 h-5 w-5 shrink-0 accent-lagoon-600"
         />
-        <span className={`text-sm ${checked ? "text-stone-400 line-through" : ""}`}>{label}</span>
+        <span className={`text-sm ${checked ? "text-stone-400 line-through" : ""}`}>
+          {label}
+          {hint && <span className="block text-xs text-stone-500">{hint}</span>}
+        </span>
       </label>
+      {url && (
+        <span className="text-sm">
+          <ExtLink href={url}>Site oficial</ExtLink>
+        </span>
+      )}
       {onDelete && (
         <button
           type="button"

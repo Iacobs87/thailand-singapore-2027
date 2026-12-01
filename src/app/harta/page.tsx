@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Card, ExtLink, PageTitle, SectionTitle } from "@/components/ui";
-import { formatDate, mapsLink, trip } from "@/lib/trip";
+import { formatDate, mapsLink, mapsSearch, trip } from "@/lib/trip";
 import { TripMap } from "./TripMap";
 
 export const metadata: Metadata = { title: "Hartă" };
@@ -10,7 +10,7 @@ export default function Harta() {
     <>
       <PageTitle
         title="Hartă și traseu"
-        subtitle="Pinii arată zone aproximative, nu hoteluri. Harta are nevoie de internet; linkurile Google Maps de mai jos funcționează oricând."
+        subtitle="Pinii arată hotelurile rezervate; Ao Nang, Phuket și Cheow Lan Lake sunt aproximative. Harta are nevoie de internet; linkurile Google Maps de mai jos funcționează oricând."
       />
       <TripMap />
 
@@ -28,17 +28,17 @@ export default function Harta() {
                   {formatDate(d.checkIn, true)} → {formatDate(d.checkOut, true)}
                 </span>
               </span>
-              <ExtLink href={mapsLink(d.coordinates[0], d.coordinates[1])}>Maps</ExtLink>
+              <ExtLink href={d.hotel ? mapsSearch(`${d.hotel.name}, ${d.hotel.address}`) : mapsLink(d.coordinates[0], d.coordinates[1])}>Maps</ExtLink>
             </Card>
           </li>
         ))}
       </ol>
 
-      <SectionTitle>Aeroporturi și porturi</SectionTitle>
+      <SectionTitle>Aeroporturi și excursii</SectionTitle>
       <ul className="grid gap-1 text-sm sm:grid-cols-2">
         {trip.mapPoints.map((p) => (
           <li key={p.id}>
-            {p.kind === "airport" ? "✈️" : "⛴️"} <ExtLink href={mapsLink(p.coordinates[0], p.coordinates[1])}>{p.label}</ExtLink>
+            {p.kind === "airport" ? "✈️" : "🛶"} <ExtLink href={mapsLink(p.coordinates[0], p.coordinates[1])}>{p.label}</ExtLink>
           </li>
         ))}
       </ul>
