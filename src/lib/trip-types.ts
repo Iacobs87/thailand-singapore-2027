@@ -6,7 +6,9 @@ export type Timezone = "Asia/Bangkok" | "Asia/Singapore" | "Europe/Istanbul" | "
 
 export interface Hotel {
   name: string;
-  address: string;
+  address?: string;
+  /** Google Maps link supplied by the travellers. */
+  mapsUrl?: string;
   url?: string;
   checkInTime?: string;
   checkOutTime?: string;

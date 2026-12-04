@@ -55,7 +55,7 @@ export function TripMap() {
           iconAnchor: [13, 13],
         });
         L.marker(d.coordinates, { icon, title: d.name })
-          .bindPopup(`<strong>${i + 1}. ${d.name}</strong><br>${d.checkIn.slice(8)}–${d.checkOut.slice(8)} ian. · ${d.nights} nopți<br>${d.hotel ? `${d.hotel.name}<br>${d.hotel.address}` : "<em>Zonă aproximativă, hotel de stabilit</em>"}`)
+          .bindPopup(`<strong>${i + 1}. ${d.name}</strong><br>${d.checkIn.slice(8)}–${d.checkOut.slice(8)} ian. · ${d.nights} nopți<br>${d.hotel ? `${d.hotel.name}${d.hotel.address ? `<br>${d.hotel.address}` : ""}` : "<em>Zonă aproximativă, hotel de stabilit</em>"}`)
           .addTo(map);
       });
       fit(map, "all", L);

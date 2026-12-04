@@ -104,6 +104,7 @@ export function mapsLink(lat: number, lng: number): string {
 
 /** Booked hotel by name and town; Google resolves this better than the long Thai addresses. */
 export function hotelMapsLink(d: Destination): string {
+  if (d.hotel?.mapsUrl) return d.hotel.mapsUrl;
   return d.hotel ? mapsSearch(`${d.hotel.name}, ${d.name.split(" / ").pop()}, ${d.country}`) : mapsLink(d.coordinates[0], d.coordinates[1]);
 }
 

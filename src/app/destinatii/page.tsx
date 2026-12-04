@@ -16,7 +16,7 @@ const EMOJI: Record<string, string> = { bangkok: "🛕", singapore: "🌆", krab
 export default function Destinatii() {
   return (
     <>
-      <PageTitle title="Destinații" subtitle="Cazarea, ce vedeți și cum vă deplasați. Hotelul din Phuket este încă de rezervat." />
+      <PageTitle title="Destinații" subtitle="Cazarea, ce vedeți și cum vă deplasați. Toate cele 5 cazări sunt rezervate." />
       <div className="space-y-4">
         {trip.destinations.map((d, i) => {
           return (
@@ -44,7 +44,7 @@ export default function Destinatii() {
                         <p className="font-medium">
                           🏨 {d.hotel.url ? <ExtLink href={d.hotel.url}>{d.hotel.name}</ExtLink> : d.hotel.name}
                         </p>
-                        <p className="text-stone-600">{d.hotel.address}</p>
+                        {d.hotel.address && <p className="text-stone-600">{d.hotel.address}</p>}
                         <p className="my-1 flex flex-wrap gap-x-3">
                           <span>
                             📍 <ExtLink href={hotelMapsLink(d)}>Hotelul în Google Maps</ExtLink>

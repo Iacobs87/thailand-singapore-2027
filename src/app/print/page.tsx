@@ -56,7 +56,7 @@ export default function Print() {
               </td>
               <td className="py-1 pr-2">
                 {d.name}: {d.hotel?.name ?? "hotel de stabilit"}
-                {d.hotel && <span className="block text-stone-500">{d.hotel.address}</span>}
+                {d.hotel?.address && <span className="block text-stone-500">{d.hotel.address}</span>}
               </td>
               <td className="py-1">{d.hotelStatus}</td>
             </tr>

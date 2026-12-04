@@ -190,12 +190,9 @@
       "checkIn": "2027-01-15",
       "checkOut": "2027-01-18",
       "nights": 3,
-      "hotelStatus": "De rezervat",
-      "coordinates": [8.092, 98.299],
-      "suggestedAreas": [
-        "Nai Yang, aproape de aeroport",
-        "Bang Tao, dacă se preferă zona de resort"
-      ],
+      "hotelStatus": "Rezervat",
+      "coordinates": [7.8838289, 98.3645011],
+      "suggestedAreas": [],
       "highlights": [
         "Khao Phra Thaeo Wildlife Sanctuary",
         "Bang Pae / Ton Sai Waterfall",
@@ -204,12 +201,20 @@
       ],
       "logistics": [
         "Sosire pe cale rutieră din Khao Sok",
-        "Nai Yang e la 10–20 min de aeroport"
+        "Aeroportul HKT e la aprox. 30 km: 40–50 min cu mașina, mai mult dimineața în trafic",
+        "Phuket Old Town și piața Lard Yai sunt aproape; plajele din vest sunt la 20–30 min cu mașina"
       ],
       "notes": [
-        "Pe 18 ianuarie zbor la 08:55; țintă sosire aeroport 06:00",
+        "Pe 18 ianuarie zbor la 08:55; țintă sosire aeroport 06:00, deci plecare de la hotel în jur de 05:00",
         "17 ianuarie este duminică: posibilă piață Lard Yai în Old Town"
-      ]
+      ],
+      "hotel": {
+        "name": "Naka Residence Hotel",
+        "mapsUrl": "https://maps.app.goo.gl/F4cv9b22mb5831Ew8",
+        "details": [
+          "Zona Phuket Town, la sud de Old Town"
+        ]
+      }
     }
   ],
   "mapPoints": [
@@ -409,7 +414,7 @@
       "status": "confirmed",
       "statusRo": "Rezervat",
       "notes": [
-        "Fiți la aeroport în jur de 06:00",
+        "Fiți la aeroport în jur de 06:00 (plecare de la hotel în jur de 05:00)",
         "Escală de o noapte la Istanbul: 16h30 până la TK1043, pe 19 ianuarie la 08:20"
       ]
     },
@@ -645,7 +650,7 @@
       "place": "Plecare din Phuket",
       "theme": "Phuket → Istanbul",
       "activities": [
-        "La aeroportul HKT în jur de 06:00",
+        "Plecare de la Naka Residence în jur de 05:00; la aeroportul HKT în jur de 06:00",
         "TK167 HKT 08:55 → IST 15:50",
         "Noapte la Istanbul, escală de 16h30 (cazare de stabilit)"
       ],
@@ -742,26 +747,27 @@
     },
     {
       "date": "2027-01-15",
-      "route": "Hotel Khao Sok → hotel Phuket",
+      "route": "Hotel Khao Sok → Naka Residence Hotel (Phuket)",
       "mode": "ground",
       "recommended": "Transfer rutier, plecare în jur de 10:00",
       "options": [
         "Operator de stabilit"
       ],
-      "durationDoorToDoor": "aprox. 2,5–4 ore, în funcție de hotelul din Phuket și trafic",
+      "durationDoorToDoor": "aprox. 2,5–4 ore, în funcție de trafic",
       "status": "operator pending",
       "statusRo": "De rezervat"
     },
     {
       "date": "2027-01-18",
-      "route": "Hotel Phuket → aeroport HKT",
+      "route": "Naka Residence Hotel → aeroport HKT",
       "mode": "ground",
-      "recommended": "Shuttle de la hotel rezervat dinainte / taxi",
+      "recommended": "Taxi / Grab rezervat dinainte, plecare în jur de 05:00",
       "options": [
-        "Shuttle hotel",
-        "Taxi"
+        "Taxi rezervat dinainte",
+        "Grab",
+        "Transfer prin hotel, dacă oferă"
       ],
-      "durationDoorToDoor": "10–20 min din Nai Yang",
+      "durationDoorToDoor": "aprox. 40–50 min (aprox. 30 km)",
       "status": "planned",
       "statusRo": "Planificat"
     }
@@ -790,11 +796,6 @@
     {
       "id": "check-hotel-sin",
       "label": "Park View Hotel: comunică ora estimată a sosirii; card de credit fizic la check-in",
-      "done": false
-    },
-    {
-      "id": "check-hotel-phuket",
-      "label": "Rezervă hotelul din Phuket (15–18 ianuarie)",
       "done": false
     },
     {
@@ -860,7 +861,7 @@
     },
     {
       "id": "check-hkt-transfer",
-      "label": "Rezervă transfer matinal la aeroportul Phuket pentru 18 ianuarie",
+      "label": "Rezervă taxi pentru 18 ianuarie, plecare de la Naka Residence în jur de 05:00 spre HKT",
       "done": false
     },
     {
@@ -875,7 +876,7 @@
     }
   ],
   "assumptions": [
-    "Cazare confirmată: Villa Mungkala (Bangkok), Park View Hotel (Singapore), Thip Siam Village (Ao Nang) și Khao Sok Green Mountain View. Hotelul din Phuket este de rezervat.",
+    "Cazare confirmată în toate cele 5 destinații: Villa Mungkala, Park View Hotel, Thip Siam Village, Khao Sok Green Mountain View și Naka Residence Hotel. Nu e stabilită doar noaptea de 18–19 ianuarie la Istanbul.",
     "Toate cele 6 segmente de zbor sunt rezervate, verificate pe bilete la 1 decembrie 2026; orele se pot schimba, deci reverificați înainte de plecare.",
     "Noaptea de 18–19 ianuarie la Istanbul nu are cazare stabilită și nu este inclusă în cele 17 nopți.",
     "Activitățile din 10–14 ianuarie sunt alese sau planificate, nu cumpărate; operatorii pentru trekking, plută și Cheow Lan Lake sunt de stabilit.",
@@ -883,7 +884,7 @@
     "Dimensiunile bagajelor de cabină și totalul Xtra Carry On sunt reguli generale ale companiilor; reverificați înainte de zbor.",
     "Piața Lard Yai din 17 ianuarie depinde de program — verifică local.",
     "Datele de deschidere pentru TDAC și SG Arrival Card se verifică pe site-urile oficiale.",
-    "Pe hartă, Phuket și Cheow Lan Lake au poziții aproximative."
+    "Pe hartă, Cheow Lan Lake are o poziție aproximativă. Durata drumului Naka Residence → HKT este o estimare."
   ],
   "officialLinks": [
     {
